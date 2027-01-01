@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2026-12-31T11:24:40.708Z",
+  "fetched_at": "2027-01-01T11:38:06.355Z",
   "count": 500,
   "awards": [
+    {
+      "id": "CONT_AWD_SS001730048_2800_GS35F110DA_4732",
+      "award_id": "SS001730048",
+      "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+      "amount": 561474453.31,
+      "agency": "Social Security Administration",
+      "naics": null,
+      "description": "THE GOVERNMENT INTENDS TO ESTABLISH A SINGLE-AWARD DELIVERY ORDER BASE PLUS FOUR 1YEAR OPTION PERIODS FOR THE RENEWAL OF IBM SOFTWARE MAINTENANCE AND THE PURCHASE OF MORE ADDITIONAL IBM SOFTWARE LICENSES AGAINST THE GENERAL SERVICES ADMINISTRATIONS FEDERAL SUPPLY SCHEDULE PROGRAM. PREVIOUS ORDER SS0",
+      "start_date": "2016-12-31",
+      "end_date": "2027-12-30"
+    },
     {
       "id": "CONT_AWD_SECHQ116C0032_5000_-NONE-_-NONE-",
       "award_id": "SECHQ116C0032",
@@ -12,6 +23,17 @@
       "description": "INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF",
       "start_date": "2016-02-01",
       "end_date": "2026-12-28"
+    },
+    {
+      "id": "CONT_AWD_N0016426FL150_9700_N0016423DJQ05_9700",
+      "award_id": "N0016426FL150",
+      "recipient": "TELEDYNE FLIR DEFENSE, LLC",
+      "amount": 592734,
+      "agency": "Department of Defense",
+      "naics": null,
+      "description": "TTANDE AND REPAIR OF MARFLIR II LRUS",
+      "start_date": "2026-08-24",
+      "end_date": "2027-03-30"
     },
     {
       "id": "CONT_AWD_IND15PD00353_1406_DEAM3609GO29029_8900",
@@ -102,6 +124,17 @@
       "end_date": "2012-04-13"
     },
     {
+      "id": "CONT_AWD_HHSF223200950104P_7524_-NONE-_-NONE-",
+      "award_id": "HHSF223200950104P",
+      "recipient": "IQVIA GOVERNMENT SOLUTIONS INC",
+      "amount": 1119726,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "DRUG PROMOTION DATA",
+      "start_date": "2009-07-01",
+      "end_date": "2013-06-30"
+    },
+    {
       "id": "CONT_AWD_HHSF223200820107P_7524_-NONE-_-NONE-",
       "award_id": "HHSF223200820107P",
       "recipient": "AMERICAN ASSOCIATION OF PHARMACEUTICAL SCIENTISTS",
@@ -122,6 +155,17 @@
       "description": "BIO-RAD",
       "start_date": "2006-09-11",
       "end_date": "2006-10-11"
+    },
+    {
+      "id": "CONT_AWD_HHSF22314001_7524_HHSF223201110025B_7524",
+      "award_id": "HHSF22314001",
+      "recipient": "ACCLARO RESEARCH SOLUTIONS, INC.",
+      "amount": 150003.25,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "IGF::OT::IGF",
+      "start_date": "2014-07-02",
+      "end_date": "2017-01-06"
     },
     {
       "id": "CONT_AWD_HHSF223038500T2_7524_223038500_7524",
@@ -179,6 +223,28 @@
       "end_date": "2006-03-24"
     },
     {
+      "id": "CONT_AWD_HHS223038722HHSF223038722T1_7524_223038722_7524",
+      "award_id": "HHS223038722HHSF223038722T1",
+      "recipient": "TRUSTEES OF INDIANA UNIVERSITY",
+      "amount": 18520.76,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "DRUG METABOLISM IN WOMEN",
+      "start_date": "2004-08-27",
+      "end_date": "2005-09-29"
+    },
+    {
+      "id": "CONT_AWD_HHS0004_7524_HHSF223200610007I_7524",
+      "award_id": "HHS0004",
+      "recipient": "TREK DIAGNOSTIC SYSTEMS, INC.",
+      "amount": 275000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "TREK LAB SUPPLIES",
+      "start_date": "2008-02-13",
+      "end_date": "2008-02-13"
+    },
+    {
       "id": "CONT_AWD_HC101324FC501_9700_HC101321D0006_9700",
       "award_id": "HC101324FC501",
       "recipient": "COMCAST GOVERNMENT SERVICES LLC",
@@ -188,6 +254,28 @@
       "description": "CEG6000340EBM ETHERNET TRANSPORT SERVICES",
       "start_date": "2024-07-05",
       "end_date": "2031-07-11"
+    },
+    {
+      "id": "CONT_AWD_EXIM17P0030_8300_-NONE-_-NONE-",
+      "award_id": "EXIM17P0030",
+      "recipient": "EUROMONEY TRADING LIMITED",
+      "amount": 23350,
+      "agency": "Export-Import Bank of the United States",
+      "naics": null,
+      "description": "''IGF::OT::IGF'' EUROMONEY PROJECT FINANCE MODELING",
+      "start_date": "2017-02-22",
+      "end_date": "2017-03-24"
+    },
+    {
+      "id": "CONT_AWD_DU203NP15C11_8600_-NONE-_-NONE-",
+      "award_id": "DU203NP15C11",
+      "recipient": "TIC SECURITY, LLC",
+      "amount": 534556.6,
+      "agency": "Department of Housing and Urban Development",
+      "naics": null,
+      "description": "DOOR SECURITY SYSTEMS CONTRACT",
+      "start_date": "2015-09-25",
+      "end_date": "2020-09-24"
     },
     {
       "id": "CONT_AWD_DTFR5316F00015_6930_LC14C7115_0300",
@@ -265,6 +353,28 @@
       "description": "MANAGEMENT AND OPERATING CONTRACT FOR THE SAVANNAH RIVER SITE.",
       "start_date": "2008-01-10",
       "end_date": "2027-09-30"
+    },
+    {
+      "id": "CONT_AWD_AG3144D170052_1205_HHSN316201200002W_7529",
+      "award_id": "AG3144D170052",
+      "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+      "amount": 49515170.73,
+      "agency": "Department of Agriculture",
+      "naics": null,
+      "description": "IGF::OT::IGF",
+      "start_date": "2016-12-16",
+      "end_date": "2027-05-31"
+    },
+    {
+      "id": "CONT_AWD_95C67826P0329_9534_-NONE-_-NONE-",
+      "award_id": "95C67826P0329",
+      "recipient": "SYDAR OF DC LLC",
+      "amount": 55895,
+      "agency": "District of Columbia Courts",
+      "naics": null,
+      "description": "DCSC-26-IFB-41 COURT-WIDE PRINTING & DELIVERY SERVICES BASE YEAR FOR THE PERIOD OF 8/1/2026- 7/31/2027. PRINTING CALL #1 IN THE AMOUNT OF $225.00 AND CALL #2 IN THE AMOUNT OF $4,750.00 FOR A TOTAL OF $4,975.00.",
+      "start_date": "2026-08-01",
+      "end_date": "2027-07-31"
     },
     {
       "id": "CONT_AWD_95C67826P0070_9534_-NONE-_-NONE-",
@@ -578,7 +688,7 @@
       "id": "CONT_AWD_91003126F0021_9100_91003123D0004_9100",
       "award_id": "91003126F0021",
       "recipient": "MISSOURI HIGHER EDUCATION LOAN AUTHORITY",
-      "amount": 216873066.86,
+      "amount": 218878008.78,
       "agency": "Department of Education",
       "naics": null,
       "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONTRACT F",
@@ -630,15 +740,26 @@
       "end_date": "2027-12-23"
     },
     {
-      "id": "CONT_AWD_91003126F0002_9100_91003121D0002_9100",
-      "award_id": "91003126F0002",
-      "recipient": "KONIAG MANAGEMENT SOLUTIONS LLC",
-      "amount": 6817113.6,
+      "id": "CONT_AWD_91003125F0043_9100_91003123D0004_9100",
+      "award_id": "91003125F0043",
+      "recipient": "MISSOURI HIGHER EDUCATION LOAN AUTHORITY",
+      "amount": 87421563.65,
       "agency": "Department of Education",
       "naics": null,
-      "description": "TASK ORDER AWARD FOR TECHNOLOGY DIRECTORATE SERVICES PLATFORM (TDSP) MODERNIZATION AND SUPPORT SERVICES FROM 12/28/25 THROUGH 12/27/26 IN THE AMOUNT OF $3,408,556.80.",
-      "start_date": "2025-12-28",
-      "end_date": "2027-12-27"
+      "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED BY THE USDS SERVICER MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONTRACT F",
+      "start_date": "2025-10-01",
+      "end_date": "2027-09-18"
+    },
+    {
+      "id": "CONT_AWD_91003124F0320_9100_91003123D0004_9100",
+      "award_id": "91003124F0320",
+      "recipient": "MISSOURI HIGHER EDUCATION LOAN AUTHORITY",
+      "amount": 220803803.79,
+      "agency": "Department of Education",
+      "naics": null,
+      "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVIDED MUST BE IN ACCORDANCE WITH THE REQUIREMENTS OF THE CONTRACT FOR THE TASK ORDER.",
+      "start_date": "2024-07-01",
+      "end_date": "2027-06-19"
     },
     {
       "id": "CONT_AWD_91003122F0002_9100_GS00Q17NSD3009_4732",
@@ -707,6 +828,17 @@
       "end_date": "2026-12-31"
     },
     {
+      "id": "CONT_AWD_89503425PWA001983_8900_-NONE-_-NONE-",
+      "award_id": "89503425PWA001983",
+      "recipient": "TECHNOLOGY FOR ENERGY CORP",
+      "amount": 13439.79,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "REPAIRS FOR POWERMETRICS METER TEST SET",
+      "start_date": "2024-12-18",
+      "end_date": "2026-11-30"
+    },
+    {
       "id": "CONT_AWD_89503327FWA000165_8900_89503322AWA000009_8900",
       "award_id": "89503327FWA000165",
       "recipient": "BLACK GOLD INDUSTRIES",
@@ -751,6 +883,28 @@
       "end_date": "2027-01-31"
     },
     {
+      "id": "CONT_AWD_89503324PWA000354_8900_-NONE-_-NONE-",
+      "award_id": "89503324PWA000354",
+      "recipient": "ATI GOVERNMENT SOLUTIONS LLC",
+      "amount": 745721,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "PURCHASE ORDER FOR COTTONWOOD SUBSTATION CONTROL BUILDING TRANSFORMER EQUIPMENT",
+      "start_date": "2024-09-18",
+      "end_date": "2026-12-23"
+    },
+    {
+      "id": "CONT_AWD_89503027PWA000545_8900_-NONE-_-NONE-",
+      "award_id": "89503027PWA000545",
+      "recipient": "DANIEL L. SUN, INC.",
+      "amount": 83655.98,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "SNC ITOA 2027 MAINTENANCE SUPPORT RENEWAL",
+      "start_date": "2026-12-30",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_89503027PWA000543_8900_-NONE-_-NONE-",
       "award_id": "89503027PWA000543",
       "recipient": "ITRON INC",
@@ -760,6 +914,28 @@
       "description": "ITRON (MV90/METRIXIDR) LICENSE AND MAINTENANCE RENEWAL-FITARA 019031005202601",
       "start_date": "2026-12-28",
       "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_89503027FWA401227_8900_47PA0426D0014_4740",
+      "award_id": "89503027FWA401227",
+      "recipient": "PUBLIC SERVICE COMPANY OF COLORADO",
+      "amount": 210000,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "UTILITIES SERVICES FOR WAPA HEADQUARTERS OFFICE IN LAKEWOOD, CO FOR 2027",
+      "start_date": "2026-12-30",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_89503026FWA401198_8900_NNG15SD27B_8000",
+      "award_id": "89503026FWA401198",
+      "recipient": "V3GATE, LLC",
+      "amount": 170176,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "FY-26 CISCO VOIP HARDWARE UPGRADE",
+      "start_date": "2026-06-30",
+      "end_date": "2026-08-14"
     },
     {
       "id": "CONT_AWD_89503021CWA000010_8900_-NONE-_-NONE-",
@@ -782,6 +958,17 @@
       "description": "HANFORD CPCC TASK ORDER 8 - NAVY REACTOR COMPARTMENT PROGRAM TASK ORDER AWARD, NOTICE TO PROCEED AND NOT TO EXCEED.",
       "start_date": "2024-08-23",
       "end_date": "2029-12-12"
+    },
+    {
+      "id": "CONT_AWD_89303727FEM400353_8900_47QTCA18D008L_4732",
+      "award_id": "89303727FEM400353",
+      "recipient": "GARTNER, INC.",
+      "amount": 430000,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "GARTNER SUBSCRIPTION SERVICES ARE BEING RENEWED THROUGH THE GSA SCHEDULE CONTRACT NO. 47QTCA18D008L.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-12-31"
     },
     {
       "id": "CONT_AWD_89303327PEM000283_8900_-NONE-_-NONE-",
@@ -861,6 +1048,17 @@
       "end_date": "2027-06-30"
     },
     {
+      "id": "CONT_AWD_89303023FSE000003_8900_89303023ASE000001_8900",
+      "award_id": "89303023FSE000003",
+      "recipient": "ICF INCORPORATED, L.L.C.",
+      "amount": 7718465.18,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "ORDER 89303023FSE000003 UNDER U.S. DEPARTMENT OF ENERGY'S (DOE) THIRD-PARTY REBATE ADMINISTRATION BLANKET PURCHASE AGREEMENT (BPA) 89303023ASE00001 FOR THE OFFICE OF STATE AND COMMUNITY ENERGY PROGRAMS (SCEP) BIPARTISAN INFRASTRUCTURE LAW (BIL)",
+      "start_date": "2023-08-25",
+      "end_date": "2027-07-31"
+    },
+    {
       "id": "CONT_AWD_89303021PED000025_8900_-NONE-_-NONE-",
       "award_id": "89303021PED000025",
       "recipient": "WINGSWEPT, LLC",
@@ -872,6 +1070,17 @@
       "end_date": "2027-03-31"
     },
     {
+      "id": "CONT_AWD_89303021FIM400050_8900_GS00Q17NSD3006_4732",
+      "award_id": "89303021FIM400050",
+      "recipient": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
+      "amount": 3529961.05,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "THE DOE REQUIRES DATA SERVICES TO SUPPORT HQ BASED OPERATIONS AND FIELD SITE ORGANIZATIONS (PRIMARILY CONTINENTAL UNITED STATES (CONUS) WITH A LIMITED NUMBER OF OUTSIDE CONUS (OCONUS) LOCATIONS (HAWAII, ENGLAND, AND JAPAN). THIS INCLUDES BUT IS NOT L",
+      "start_date": "2021-08-04",
+      "end_date": "2027-04-30"
+    },
+    {
       "id": "CONT_AWD_89303021FAU400007_8900_GS07F9158S_4730",
       "award_id": "89303021FAU400007",
       "recipient": "INTEGRATED SECURITY TECHNOLOGIES, INC",
@@ -881,6 +1090,83 @@
       "description": "INTEGRATED SECURITY MANAGEMENT SYSTEM (ISMS) SUPPORT SERVICES",
       "start_date": "2021-09-22",
       "end_date": "2027-09-21"
+    },
+    {
+      "id": "CONT_AWD_89243527FEX400007_8900_89243526DCR000002_8900",
+      "award_id": "89243527FEX400007",
+      "recipient": "VALI COOPER INTERNATIONAL LLC",
+      "amount": 585000,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "TASK ORDER FOR GENERAL PROJECT SUPPORT, MEETING ATTENDANCE, AND REPORTING - CONTRACT YEAR 2",
+      "start_date": "2026-12-30",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_89243527FEX400006_8900_89243523DCR000001_8900",
+      "award_id": "89243527FEX400006",
+      "recipient": "SAYBOLT LP",
+      "amount": 124060,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "TASK ORDER IS FOR 4 COMPREHENSIVE ASSAYS (OPTION YEAR 3)",
+      "start_date": "2026-12-30",
+      "end_date": "2027-02-26"
+    },
+    {
+      "id": "CONT_AWD_89243525FCR000017_8900_89243521AFE000001_8900",
+      "award_id": "89243525FCR000017",
+      "recipient": "PARAGON PROFESSIONAL SERVICES LLC",
+      "amount": 11283926.15,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "ORDER FOR BPA YEAR 5 FIELD WORK",
+      "start_date": "2025-08-28",
+      "end_date": "2027-01-08"
+    },
+    {
+      "id": "CONT_AWD_89243525FCR000016_8900_89243521AFE000001_8900",
+      "award_id": "89243525FCR000016",
+      "recipient": "PARAGON PROFESSIONAL SERVICES LLC",
+      "amount": 5188978.17,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "ORDER FOR PROJECT MANAGEMENT FOR BPA YEAR 5",
+      "start_date": "2025-05-01",
+      "end_date": "2027-01-08"
+    },
+    {
+      "id": "CONT_AWD_89243524FCR000005_8900_89243521AFE000001_8900",
+      "award_id": "89243524FCR000005",
+      "recipient": "PARAGON PROFESSIONAL SERVICES LLC",
+      "amount": 1074919,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "FORMER NAVAL PETROLEUM RESERVE NO. 1 CLOSURE PROJECT - OPERATION OF A SOIL VAPOR EXTRACTION (SVE) SYSTEM AT AREA OF CONCERN (AOC) 115-001",
+      "start_date": "2024-08-13",
+      "end_date": "2027-01-08"
+    },
+    {
+      "id": "CONT_AWD_89243426FEE000565_8900_89243423AEE000009_8900",
+      "award_id": "89243426FEE000565",
+      "recipient": "RACK-WILDNER & REESE, INC.",
+      "amount": 3848910.7,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "ORDER FOR THE DEPARTMENT OF ENERGY (DOE) OFFICE OF CRITICAL MINERALS AND ENERGY INNOVATION (CMEI), STRATEGIC ENGAGEMENT AND OUTREACH SUPPORT SERVICES (SEOSS), OFFICE OF THE UNDER SECRETARY FOR SCIENCE",
+      "start_date": "2025-12-30",
+      "end_date": "2027-12-30"
+    },
+    {
+      "id": "CONT_AWD_89243327PEX000008_8900_-NONE-_-NONE-",
+      "award_id": "89243327PEX000008",
+      "recipient": "GREEN IMAGING TECHNOLOGIES INC",
+      "amount": 1438250,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "IRA IMACORE 3T IMAGING SYSTEM",
+      "start_date": "2026-12-30",
+      "end_date": "2027-10-21"
     },
     {
       "id": "CONT_AWD_89243326PFE000939_8900_-NONE-_-NONE-",
@@ -1059,17 +1345,6 @@
       "end_date": "2029-11-14"
     },
     {
-      "id": "CONT_AWD_89233126PNA000208_8900_-NONE-_-NONE-",
-      "award_id": "89233126PNA000208",
-      "recipient": "AMAZON WEB SERVICES, INC.",
-      "amount": 10000000,
-      "agency": "Department of Energy",
-      "naics": null,
-      "description": "AWS GENESIS DEMONSTRATOR",
-      "start_date": "2026-01-05",
-      "end_date": "2028-01-04"
-    },
-    {
       "id": "CONT_AWD_89233126FNA400763_8900_47QTCA24D004L_4732",
       "award_id": "89233126FNA400763",
       "recipient": "PALANTIR TECHNOLOGIES INC.",
@@ -1103,6 +1378,50 @@
       "end_date": "2036-02-29"
     },
     {
+      "id": "CONT_AWD_89233124CNA000384_8900_-NONE-_-NONE-",
+      "award_id": "89233124CNA000384",
+      "recipient": "GRAHAM INC.",
+      "amount": 347733.06,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE EEO AND WORKPLACE ADMINISTRATIVE INVESTIGATIONS SERVICES TO THE OFFICE OF CIVIL RIGHTS (NA-1.2) FOR ALL DEPARTMENT OF ENERGY/NATIONAL NUCLEAR SECURITY ADMINISTRATION DOE/NNSA.",
+      "start_date": "2024-10-01",
+      "end_date": "2027-09-30"
+    },
+    {
+      "id": "CONT_AWD_89233124CNA000329_8900_-NONE-_-NONE-",
+      "award_id": "89233124CNA000329",
+      "recipient": "TKC GLOBAL SOLUTIONS, LLC",
+      "amount": 20330045.5,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "PERSONNEL SECURITY & FACILITY CLEARANCES SUPPORT SERVICES FOR DOE/NATIONAL NUCLEAR SECURITY ADMINISTRATION, OFFICE OF PERSONNEL & FACILITY CLEARANCES AND CLASSIFICATION (OPFCC - NA-74), JOHN A. GORDON ALBUQUERQUE COMPLEX.",
+      "start_date": "2024-01-02",
+      "end_date": "2029-01-01"
+    },
+    {
+      "id": "CONT_AWD_89233121FNA400384_8900_GS00F0092N_4730",
+      "award_id": "89233121FNA400384",
+      "recipient": "NAVARRO RESEARCH AND ENGINEERING, INC.",
+      "amount": 2212791.93,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "IGF:CL:IGF U.S. DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S (DOE/NNSA) TECHNICAL, ENGINEERING, AND PROGRAMMATIC SUPPORT SERVICES II (TEPS II) BLANKET PURCHASE AGREEMENT (BPA) HOLDERS-- TECHNICAL SUPPORT SERVICES FOR THE T",
+      "start_date": "2021-09-30",
+      "end_date": "2027-01-31"
+    },
+    {
+      "id": "CONT_AWD_89233120CNA000145_8900_-NONE-_-NONE-",
+      "award_id": "89233120CNA000145",
+      "recipient": "INCORPORATED COUNTY OF LOS ALAMOS",
+      "amount": 0,
+      "agency": "Department of Energy",
+      "naics": null,
+      "description": "LOS ALAMOS NATIONAL LABORATORY (LANL) WATER SERVICES CONTRACT FOR LOS ALAMOS FIELD OFFICE - NA-00-LA.",
+      "start_date": "2020-10-01",
+      "end_date": "2030-09-30"
+    },
+    {
       "id": "CONT_AWD_89233018CNR000004_8900_-NONE-_-NONE-",
       "award_id": "89233018CNR000004",
       "recipient": "FLUOR MARINE PROPULSION, LLC",
@@ -1114,6 +1433,28 @@
       "end_date": "2028-09-30"
     },
     {
+      "id": "CONT_AWD_88310327F00049_8800_80TECH26D1583_8000",
+      "award_id": "88310327F00049",
+      "recipient": "DLT SOLUTIONS, LLC",
+      "amount": 251865,
+      "agency": "National Archives and Records Administration",
+      "naics": null,
+      "description": "RENEW NISP ORACLE MARKET DRIVEN SUPPORT FOR CY2027.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_88310327F00047_8800_80TECH26D2084_8000",
+      "award_id": "88310327F00047",
+      "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+      "amount": 37519.97,
+      "agency": "National Archives and Records Administration",
+      "naics": null,
+      "description": "CLASSIFIED PERL ZYLAB SW & TECHNICAL SUPPORT",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_88310326F00238_8800_GS00F0007X_4732",
       "award_id": "88310326F00238",
       "recipient": "POTOMACWAVE, INC.",
@@ -1123,6 +1464,28 @@
       "description": "STANDARD FEDDATACHECK SUBSCRIPTION - BZ",
       "start_date": "2026-09-30",
       "end_date": "2031-09-29"
+    },
+    {
+      "id": "CONT_AWD_88310326F00193_8800_88310324A00027_8800",
+      "award_id": "88310326F00193",
+      "recipient": "COMMUNICATIONS RESOURCE INC",
+      "amount": 1304158.17,
+      "agency": "National Archives and Records Administration",
+      "naics": null,
+      "description": "PHASES II - VI VIDEO SURVEILLANCE SYSTEMS AT DD EISENHOWER PRESIDENTIAL LIBRARY",
+      "start_date": "2026-08-26",
+      "end_date": "2029-09-25"
+    },
+    {
+      "id": "CONT_AWD_88310326C00011_8800_-NONE-_-NONE-",
+      "award_id": "88310326C00011",
+      "recipient": "CAPE FOX ENDEAVOR, LLC",
+      "amount": 10000000,
+      "agency": "National Archives and Records Administration",
+      "naics": null,
+      "description": "NARA & DOD 1776 AWARD PROJECT - CIVIC EDUCATION JOINT AGENCY INITIATIVE",
+      "start_date": "2026-09-30",
+      "end_date": "2027-08-31"
     },
     {
       "id": "CONT_AWD_88310325F00233_8800_GS07F0168T_4730",
@@ -1191,6 +1554,17 @@
       "end_date": "2026-12-31"
     },
     {
+      "id": "CONT_AWD_88310322P00007_8800_-NONE-_-NONE-",
+      "award_id": "88310322P00007",
+      "recipient": "TECH ELECTRONICS, INC",
+      "amount": 139255,
+      "agency": "National Archives and Records Administration",
+      "naics": null,
+      "description": "VIDEO SURVEILLANCE SYSTEM UPGRADE AND MAINTENANCE",
+      "start_date": "2021-11-01",
+      "end_date": "2027-04-30"
+    },
+    {
       "id": "CONT_AWD_86615425C00002_8600_-NONE-_-NONE-",
       "award_id": "86615425C00002",
       "recipient": "PERATON INC.",
@@ -1200,6 +1574,17 @@
       "description": "TIER 3 EXTERNAL DISASTER RECOVERY COLOCATION (EDRC) DATA CENTER",
       "start_date": "2025-02-01",
       "end_date": "2027-01-31"
+    },
+    {
+      "id": "CONT_AWD_86615321C00018_8600_-NONE-_-NONE-",
+      "award_id": "86615321C00018",
+      "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+      "amount": 11411207.03,
+      "agency": "Department of Housing and Urban Development",
+      "naics": null,
+      "description": "OPERATION AND MAINTENANCE (O&M) AND DEVELOPMENT, MODERNIZATION AND ENHANCEMENT (DME)SUPPORT FOR THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT ENTERPRISE TALENT MANAGEMENT SYSTEM",
+      "start_date": "2021-09-30",
+      "end_date": "2027-03-29"
     },
     {
       "id": "CONT_AWD_86615124F00013_8600_47QRAA24D009Q_4732",
@@ -1222,6 +1607,17 @@
       "description": "EO14042 ENTERPRISE RISK MANAGEMENT.",
       "start_date": "2024-09-30",
       "end_date": "2025-03-21"
+    },
+    {
+      "id": "CONT_AWD_86615123F00024_8600_86615121A00002_8600",
+      "award_id": "86615123F00024",
+      "recipient": "GUIDEHOUSE INC.",
+      "amount": 2744713.52,
+      "agency": "Department of Housing and Urban Development",
+      "naics": null,
+      "description": "EO14042 THE CONTRACTOR SHALL PROVIDE THE ANNUAL FORMULA GRANT ALLOCATION PROCESS AND IMPROVE ITS LEGAL AND FINANCIAL INTEGRITY OF PROGRAMS, MITIGATE HISTORICAL AND REPETITIVE EFFORTS, AND BUILD TRUST WITH ITS CUSTOMERS.",
+      "start_date": "2023-09-30",
+      "end_date": "2026-09-29"
     },
     {
       "id": "CONT_AWD_86614924F00036_8600_86614822D00002_8600",
@@ -1279,6 +1675,17 @@
       "end_date": "2024-02-05"
     },
     {
+      "id": "CONT_AWD_86614820C00004_8600_-NONE-_-NONE-",
+      "award_id": "86614820C00004",
+      "recipient": "STRATEGICIT SOLUTIONS LLC",
+      "amount": 3788904.58,
+      "agency": "Department of Housing and Urban Development",
+      "naics": null,
+      "description": "THE OBJECTIVE OF THE REAC RESEARCH AND REPORTING IS TO ASSIST THE RESEARCH AND DEVELOPMENT DIVISION (R&D) IN PERFORMING STATISTICAL, ECONOMICAL, AND MATHEMATICAL RESEARCH ON PERFORMANCE INDICATORS LEADING TO REPORTS WITH GREATER ACCURACY AND PREC",
+      "start_date": "2020-08-31",
+      "end_date": "2026-02-28"
+    },
+    {
       "id": "CONT_AWD_86614627C00001_8600_-NONE-_-NONE-",
       "award_id": "86614627C00001",
       "recipient": "GOVATRON, LLC",
@@ -1312,6 +1719,39 @@
       "end_date": "2022-09-14"
     },
     {
+      "id": "CONT_AWD_83310127F3EE0_8300_83310126AEE03_8300",
+      "award_id": "83310127F3EE0",
+      "recipient": "ROCK SOLID OPTIONS INC",
+      "amount": 7823,
+      "agency": "Export-Import Bank of the United States",
+      "naics": null,
+      "description": "FY27 EEO INVESTIGATION SERVICES",
+      "start_date": "2026-10-01",
+      "end_date": "2027-09-30"
+    },
+    {
+      "id": "CONT_AWD_83310127F2EE0_8300_83310126AEE02_8300",
+      "award_id": "83310127F2EE0",
+      "recipient": "GRAYADAMS CONTRACT SERVICES GROUP, LLC",
+      "amount": 11023,
+      "agency": "Export-Import Bank of the United States",
+      "naics": null,
+      "description": "FY27 EEO INVESTIGATION SERVICES",
+      "start_date": "2026-10-01",
+      "end_date": "2027-09-30"
+    },
+    {
+      "id": "CONT_AWD_83310126F0008_8300_83310126AEE04_8300",
+      "award_id": "83310126F0008",
+      "recipient": "S.J. BASHEN, INC.",
+      "amount": 5300,
+      "agency": "Export-Import Bank of the United States",
+      "naics": null,
+      "description": "EEO INVESTIGATION SERVICES",
+      "start_date": "2026-02-25",
+      "end_date": "2026-09-30"
+    },
+    {
       "id": "CONT_AWD_83310126F0007_8300_83310126AEE03_8300",
       "award_id": "83310126F0007",
       "recipient": "ROCK SOLID OPTIONS INC",
@@ -1321,6 +1761,17 @@
       "description": "EEO INVESTIGATIVE SERVICES",
       "start_date": "2026-02-17",
       "end_date": "2026-09-30"
+    },
+    {
+      "id": "CONT_AWD_83310125F0174_8300_GS00F101CA_4732",
+      "award_id": "83310125F0174",
+      "recipient": "ECONOMETRICA, INC.",
+      "amount": 165472,
+      "agency": "Export-Import Bank of the United States",
+      "naics": null,
+      "description": "EXIM PRIVACY ACT AUDIT",
+      "start_date": "2025-09-29",
+      "end_date": "2026-09-28"
     },
     {
       "id": "CONT_AWD_83310125F0144_8300_GS23F0026U_4730",
@@ -1345,6 +1796,39 @@
       "end_date": "2026-12-31"
     },
     {
+      "id": "CONT_AWD_80TECH27P0008_8000_-NONE-_-NONE-",
+      "award_id": "80TECH27P0008",
+      "recipient": "CENTRALSQUARE TECHNOLOGIES, LLC",
+      "amount": 1184099.45,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "THIS PURCHASE ORDER IS FOR CENTRALSQUARE SOFTWARE AND ASSOCIATED SERVICES FOR THE AGENCY PER QUOTE # Q-285455, DATED DECEMBER 28, 2026. THIS ORDER CONSISTS OF A BASE PERIOD AND FOUR ONE-YEAR OPTION PERIODS.  THE PERIOD OF",
+      "start_date": "2026-12-31",
+      "end_date": "2027-12-30"
+    },
+    {
+      "id": "CONT_AWD_80TECH27FA046_8000_NNG15SD74B_8000",
+      "award_id": "80TECH27FA046",
+      "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+      "amount": 1263614.5,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "THIS PURCHASE IS FOR MOTOROLA ASTRO FOR AMES RESEARCH CENTER (ARC).",
+      "start_date": "2026-12-30",
+      "end_date": "2027-04-30"
+    },
+    {
+      "id": "CONT_AWD_80NSSC27P0458_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC27P0458",
+      "recipient": "TECH SERVICE SOLUTIONS LLC",
+      "amount": 17970,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "GLOVE, MECHANICS, XL, BLACK, QUANTITY 10000, OEM PART # MG-55-011,",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-08"
+    },
+    {
       "id": "CONT_AWD_80NSSC27P0453_8000_-NONE-_-NONE-",
       "award_id": "80NSSC27P0453",
       "recipient": "WOLFSPEED INC",
@@ -1354,6 +1838,17 @@
       "description": "SILICON CARBIDE EPITAXIAL WAFERS SUITABLE FOR PROTOTYPE EXTREME ENVIRONMENT DURABLE JUNCTION FIELD EFFECT TRANSISTOR INTEGRATED CIRCUIT FABRICATION",
       "start_date": "2026-12-29",
       "end_date": "2027-03-23"
+    },
+    {
+      "id": "CONT_AWD_80NSSC27P0452_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC27P0452",
+      "recipient": "BRAY SALES, INC.",
+      "amount": 246125,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "BUTTERFLY VALVES",
+      "start_date": "2026-12-30",
+      "end_date": "2027-10-20"
     },
     {
       "id": "CONT_AWD_80NSSC27P0450_8000_-NONE-_-NONE-",
@@ -1387,6 +1882,17 @@
       "description": "FLOW SCIENCE FLOW-3D ANNUAL MAINTENANCE RENEWAL FY27 (POP: 1/1/27-12/31/27) ELMT STANDALONE",
       "start_date": "2027-01-01",
       "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_80NSSC27P0446_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC27P0446",
+      "recipient": "MOTION INDUSTRIES, INC.",
+      "amount": 24064.22,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "CUSTOM HELICAL GEARS FOR DRIVE MECHANISM WITHIN SMALL VACUUM CHAMBER",
+      "start_date": "2026-12-30",
+      "end_date": "2027-03-05"
     },
     {
       "id": "CONT_AWD_80NSSC27P0445_8000_-NONE-_-NONE-",
@@ -1444,15 +1950,15 @@
       "end_date": "2027-12-31"
     },
     {
-      "id": "CONT_AWD_80NSSC27P0426_8000_-NONE-_-NONE-",
-      "award_id": "80NSSC27P0426",
-      "recipient": "METCUT RESEARCH ASSOCIATES INC",
-      "amount": 89689.5,
+      "id": "CONT_AWD_80NSSC27P0406_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC27P0406",
+      "recipient": "ELSEVIER INC.",
+      "amount": 1502001.51,
       "agency": "National Aeronautics and Space Administration",
       "naics": null,
-      "description": "HIGH TEMPERATURE FATIGUE AND TENSILE TESTING OF SHEET METAL SPECIMENS",
-      "start_date": "2026-12-28",
-      "end_date": "2027-12-27"
+      "description": "THE ELSEVIER CONTRACT FOR SCOPUS, SCIVAL CORE, SCIENCE DIRECT TITLES AND PHYSICS AND ASTRONOMY SUBJECT COLLECTION WILL PROVIDE ENTERPRISE ACCESS TO ELECTRONIC RESOURCES AS DETERMINED BY THE NASA ENTERPRISE LIBRARY.",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
     },
     {
       "id": "CONT_AWD_80NSSC27P0370_8000_-NONE-_-NONE-",
@@ -1466,15 +1972,15 @@
       "end_date": "2027-12-29"
     },
     {
-      "id": "CONT_AWD_80NSSC27P0162_8000_-NONE-_-NONE-",
-      "award_id": "80NSSC27P0162",
-      "recipient": "JEPPESEN FOREFLIGHT, INC.",
-      "amount": 98589,
+      "id": "CONT_AWD_80NSSC27FA163_8000_NNG15SD74B_8000",
+      "award_id": "80NSSC27FA163",
+      "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+      "amount": 316480.96,
       "agency": "National Aeronautics and Space Administration",
       "naics": null,
-      "description": "GE FMS NAVDATA - 1 YEAR/13 AIRAC CYCLES - YEAR (28-DAY UPDATES) AND JEPPESEN AIRPORT DATA FOR BOEING OPT",
-      "start_date": "2026-10-29",
-      "end_date": "2027-10-28"
+      "description": "MOTOROLA LMR - APX NEXT",
+      "start_date": "2026-12-30",
+      "end_date": "2027-04-07"
     },
     {
       "id": "CONT_AWD_80NSSC27FA162_8000_NNG15SC82B_8000",
@@ -1532,6 +2038,17 @@
       "end_date": "2027-12-31"
     },
     {
+      "id": "CONT_AWD_80NSSC27C0055_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC27C0055",
+      "recipient": "SPACEWORKS ENTERPRISES INC",
+      "amount": 249967,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "80NSSC27C0055 - SPACEWORKS ENTERPRISES, INC.",
+      "start_date": "2027-01-07",
+      "end_date": "2027-09-06"
+    },
+    {
       "id": "CONT_AWD_80NSSC26P1719_8000_-NONE-_-NONE-",
       "award_id": "80NSSC26P1719",
       "recipient": "INTERNATIONAL TECHNOLOGIES TRADING INC",
@@ -1587,6 +2104,17 @@
       "end_date": "2027-01-07"
     },
     {
+      "id": "CONT_AWD_80NSSC26F0037_8000_80NSSC26D0001_8000",
+      "award_id": "80NSSC26F0037",
+      "recipient": "AIR-LOCK, INCORPORATED",
+      "amount": 371286,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "TASK ORDER 3 - NEW ADVANCED SPACESUIT COMPONENT DESIGNS AND OTHER SPARE HARDWARE",
+      "start_date": "2026-05-18",
+      "end_date": "2027-02-28"
+    },
+    {
       "id": "CONT_AWD_80NSSC26C0197_8000_-NONE-_-NONE-",
       "award_id": "80NSSC26C0197",
       "recipient": "ALOFT BIOTECHNOLOGIES, INC",
@@ -1596,6 +2124,17 @@
       "description": "SBIR PHASE I AIR-FILM CASSETTE FOR GRAVITY-INDEPENDENT LIFE SCIENCE SAMPLE PREPARATION AND ANALYSIS",
       "start_date": "2026-09-30",
       "end_date": "2027-03-30"
+    },
+    {
+      "id": "CONT_AWD_80NSSC26C0057_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC26C0057",
+      "recipient": "QUESTEK INNOVATIONS LLC",
+      "amount": 149953,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "FY26 SBIR PHASE I IGNITE - I01.02-0045 - ALLOY SIMULATION TOOLKIT FOR ROBUST OPTIMIZATION IN LOW GRAVITY (ASTRO-GRAV)",
+      "start_date": "2026-06-18",
+      "end_date": "2026-12-31"
     },
     {
       "id": "CONT_AWD_80NSSC26C0035_8000_-NONE-_-NONE-",
@@ -1620,6 +2159,17 @@
       "end_date": "2028-01-14"
     },
     {
+      "id": "CONT_AWD_80NSSC25C0454_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC25C0454",
+      "recipient": "OXEON ENERGY, INC.",
+      "amount": 2898683,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "PHASE III - SUSTAINED ON ORBIT PROPELLANT ENABLED RUGGEDIZED SOLID OXIDE FUEL CELL (SOOPER SOFC)",
+      "start_date": "2025-09-09",
+      "end_date": "2027-03-19"
+    },
+    {
       "id": "CONT_AWD_80NSSC25C0434_8000_-NONE-_-NONE-",
       "award_id": "80NSSC25C0434",
       "recipient": "HIFUNDA LLC",
@@ -1629,6 +2179,72 @@
       "description": "PHASE II-SEQ 2025 - CASTABLE INORGANIC COMPOSITE POTTING MATERIAL FOR HIGH-TEMPERATURE ELECTROMAGNETS",
       "start_date": "2025-09-16",
       "end_date": "2029-03-15"
+    },
+    {
+      "id": "CONT_AWD_80NSSC24CA217_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC24CA217",
+      "recipient": "SPACE LAB TECHNOLOGIES, LLC",
+      "amount": 899778,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "PHASE II-IGNITE - ECOMINE - BIOREGENERATIVE MINERAL MINING FROM LUNAR REGOLITH",
+      "start_date": "2024-09-30",
+      "end_date": "2027-05-31"
+    },
+    {
+      "id": "CONT_AWD_80NSSC24CA163_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC24CA163",
+      "recipient": "INNOVATIVE DYNAMICS INC.",
+      "amount": 849077,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "SBIR PHASE II -EROSION TOLERANT PASSIVE ANTI-ICING MATERIALS FOR UAM ROTOR BLADES",
+      "start_date": "2024-07-08",
+      "end_date": "2027-01-30"
+    },
+    {
+      "id": "CONT_AWD_80NSSC24CA134_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC24CA134",
+      "recipient": "THERMAVANT TECHNOLOGIES LLC",
+      "amount": 898299,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "E014042 SNIR PHASE II HIGH TEMPERATURE OSCILLATING HEAT PIPE TRANSPORT SYSTEM",
+      "start_date": "2024-07-16",
+      "end_date": "2027-07-15"
+    },
+    {
+      "id": "CONT_AWD_80NSSC24CA053_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC24CA053",
+      "recipient": "ADVANCED SPACE LLC",
+      "amount": 4631424,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "SBIR PHASE III MISSION DESIGN ANALYSIS FOR EXPLORATION SYSTEMS",
+      "start_date": "2024-04-23",
+      "end_date": "2027-12-30"
+    },
+    {
+      "id": "CONT_AWD_80NSSC23CA015_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC23CA015",
+      "recipient": "PHASE SENSITIVE INNOVATIONS INC",
+      "amount": 799991,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "E014042 STTR PHASE II A SMART SPECTRAL POLARIMETRIC&#1048579 IMAGER FOR AUTONOMOUS PLANT HEALTH MONITORING",
+      "start_date": "2022-12-12",
+      "end_date": "2027-01-31"
+    },
+    {
+      "id": "CONT_AWD_80NSSC22C0009_8000_-NONE-_-NONE-",
+      "award_id": "80NSSC22C0009",
+      "recipient": "POTSDAM SENSORS LLC",
+      "amount": 472869,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "COVID-EO14042 NOVEL REAL-TIME PARTICULAR MATTER (PM) SENSOR FOR AIR QUALITY MEASUREMENTS",
+      "start_date": "2022-01-26",
+      "end_date": "2026-12-31"
     },
     {
       "id": "CONT_AWD_80NM0027FA018_8000_80NM0018D0004_8000",
@@ -1675,6 +2291,28 @@
       "end_date": "2027-05-30"
     },
     {
+      "id": "CONT_AWD_80NM0026F7034_8000_80NM0018D0004_8000",
+      "award_id": "80NM0026F7034",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 9049138,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "AN ULTRA-COMPACT IMAGING SPECTROMETER FOR THE MOON (40-227339)",
+      "start_date": "2026-05-26",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0025F7018_8000_80NM0018D0004_8000",
+      "award_id": "80NM0025F7018",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 12426961,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "PROBE FAR-INFRARED MISSION FOR ASTROPHYSICS (PRIMA) 71-225526",
+      "start_date": "2025-01-30",
+      "end_date": "2027-04-11"
+    },
+    {
       "id": "CONT_AWD_80NM0025F7002_8000_80NM0018D0004_8000",
       "award_id": "80NM0025F7002",
       "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
@@ -1686,6 +2324,61 @@
       "end_date": "2028-09-30"
     },
     {
+      "id": "CONT_AWD_80NM0024F0010_8000_80NM0018D0004_8000",
+      "award_id": "80NM0024F0010",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 72873029,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "THE GREAT OBSERVATORY MATURATION PROGRAM (GOMAP) (71-215312)",
+      "start_date": "2024-02-15",
+      "end_date": "2028-03-26"
+    },
+    {
+      "id": "CONT_AWD_80NM0024F0002_8000_80NM0018D0004_8000",
+      "award_id": "80NM0024F0002",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 97126171,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "NASA ROSALIND FRANKLIN MISSION PROJECT (40-712104)",
+      "start_date": "2023-11-30",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0023F0042_8000_80NM0018D0004_8000",
+      "award_id": "80NM0023F0042",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 20022210,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "SENTINEL-6C PREPARATORY PROJECT (89-210199)",
+      "start_date": "2023-08-02",
+      "end_date": "2027-08-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0020F0035_8000_80NM0018D0004_8000",
+      "award_id": "80NM0020F0035",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 117544625,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "VERITAS (VENUS EMISSIVITY, RADIO SCIENCE, INSAR, TOPOGRAPHY, AND SPECTROSCOPY) (41-108259)",
+      "start_date": "2020-03-23",
+      "end_date": "2027-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0679_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0679",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 41282331,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "CASE: CONTRIBUTION TO ARIEL SPECTROSCOPY OF EXOPLANETS  71-700092",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
       "id": "CONT_AWD_80NM0018F0639_8000_80NM0018D0004_8000",
       "award_id": "80NM0018F0639",
       "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
@@ -1693,6 +2386,61 @@
       "agency": "National Aeronautics and Space Administration",
       "naics": null,
       "description": "ECOSYSTEMS SPACEBORNE THERMAL RADIOMETER EXPERIMENTS ON SPACE STATION (ECOSTRESS) 87-19641",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0629_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0629",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 221268047.59,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "MARS RECONNAISSANCE ORBITER: PHASE E 62-10131",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0614_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0614",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 22432837,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "U.S. PARTICIPATION IN RADAR FOR ICY MOON EXPLORATION (RIME) INSTRUMENT DEVELOPMENT FOR JUPITER ICY MOON EXPLORER (JUICE) 42-19087",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0607_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0607",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 322444002.47,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "MARS SCIENCE LABORATORY 67-8636",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0603_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0603",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 201582255.46,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "MARS PROGRAM MANAGEMENT AND FUTURE PLANNING 60-8583",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0595_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0595",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 96866610.18,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "MARS ODYSSEY: PHASE E 68-6480",
       "start_date": "2018-10-01",
       "end_date": "2028-09-30"
     },
@@ -1708,6 +2456,39 @@
       "end_date": "2028-09-30"
     },
     {
+      "id": "CONT_AWD_80NM0018F0560_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0560",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 120503768.54,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "PLANETARY SCIENCE PROGRAM SUPPORT 40-15961",
+      "start_date": "2018-10-01",
+      "end_date": "2027-09-26"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0541_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0541",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 25126673.59,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "ASSURANCE TECHNOLOGY PROGRAM OFFICE (ATPO) 50-13143",
+      "start_date": "2018-10-01",
+      "end_date": "2028-09-30"
+    },
+    {
+      "id": "CONT_AWD_80NM0018F0499_8000_80NM0018D0004_8000",
+      "award_id": "80NM0018F0499",
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 13570824.72,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "EXOMARS TRACE GAS ORBITER (TGO) MISSION: PHASE A 60-15345",
+      "start_date": "2018-10-01",
+      "end_date": "2027-10-31"
+    },
+    {
       "id": "CONT_AWD_80MSFC26F7007_8000_80MSFC20D0004_8000",
       "award_id": "80MSFC26F7007",
       "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
@@ -1717,6 +2498,17 @@
       "description": "THIS TASK APPLIES TO THE FIRST EXTENDED MISSION - BRIDGE PHASE OF THE MISSION. THE CONTRACTOR SHALL PROVIDE MISSION OPERATIONS MANAGEMENT TO CARRY OUT MISSION DESIGN AND PLANNING, MISSION CONTROL, AND MISSION ASSESSMENT.",
       "start_date": "2026-02-02",
       "end_date": "2029-09-30"
+    },
+    {
+      "id": "CONT_AWD_80MSFC26F0041_8000_80MSFC26D0004_8000",
+      "award_id": "80MSFC26F0041",
+      "recipient": "ARROWS EDGE LLC",
+      "amount": 2069406.34,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "TASK ORDER 003 - FACILITIES AND OPERATIONS MAINTENANCE SUPPORT SERVICES II (FOMSS II) - USER - BASE PERIOD",
+      "start_date": "2026-09-01",
+      "end_date": "2027-08-31"
     },
     {
       "id": "CONT_AWD_80MSFC26F0039_8000_80MSFC26D0004_8000",
@@ -1763,6 +2555,17 @@
       "end_date": "2027-12-31"
     },
     {
+      "id": "CONT_AWD_80LARC21F0083_8000_80LARC20D0007_8000",
+      "award_id": "80LARC21F0083",
+      "recipient": "CORNELL TECHNICAL SERVICES LLC",
+      "amount": 115865,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "ADMINISTRATION AND MANAGEMENT OF SECURE VAULT",
+      "start_date": "2021-03-17",
+      "end_date": "2025-04-18"
+    },
+    {
       "id": "CONT_AWD_80KSC027F0004_8000_80GRC025D0011_8000",
       "award_id": "80KSC027F0004",
       "recipient": "MERRICK-IMEG JOINT VENTURE, LLP",
@@ -1783,6 +2586,28 @@
       "description": "ENGINEERING SERVICES DURING THE CONSTRUCTION (ESDC) OF INTERIOR RENOVATIONS AT THE BOOSTER FABRICATION FACILITY (BFF), KSC, FL",
       "start_date": "2024-09-26",
       "end_date": "2027-01-25"
+    },
+    {
+      "id": "CONT_AWD_80HQTR27FA019_8000_80HQTR22AA002_8000",
+      "award_id": "80HQTR27FA019",
+      "recipient": "JONES LANG LASALLE AMERICAS, INC.",
+      "amount": 25882.15,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "THE CONTRACTOR SHALL DEVELOP A REAL ESTATE APPRAISAL REPORT TO DETERMINE THE FAIR MARKET VALUE AND FAIR MARKET ANNUAL LEASE RATE OF LAND AND FACILITIES LEASED BY NASA IN THE VICINITY OF COOPER'S ISLAND, ST. GEORGE'S PARISH, BERMUDA.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-03-15"
+    },
+    {
+      "id": "CONT_AWD_80HQTR26FA069_8000_80HQTR22AA002_8000",
+      "award_id": "80HQTR26FA069",
+      "recipient": "JONES LANG LASALLE AMERICAS, INC.",
+      "amount": 156160.09,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "THE CONTRACTOR SHALL PROVIDE BROKER SERVICES FOR MARKET RESEARCH, TENANT IDENTIFICATION, EVALUATION ASSISTANCE, AND NEGOTIATION SUPPORT FOR AN ENHANCED USE LEASE (EUL) OF 45 ACRES AT NASA'S MICHOUD ASSEMBLY FACILITY (MAF).",
+      "start_date": "2026-08-04",
+      "end_date": "2027-03-31"
     },
     {
       "id": "CONT_AWD_80GSFC23CA077_8000_-NONE-_-NONE-",
@@ -1807,17 +2632,6 @@
       "end_date": "2028-03-31"
     },
     {
-      "id": "CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-",
-      "award_id": "80GSFC23CA028",
-      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
-      "amount": 156509674.23,
-      "agency": "National Aeronautics and Space Administration",
-      "naics": null,
-      "description": "THE ULTRAVIOLET EXPLORER (UVEX)",
-      "start_date": "2023-03-21",
-      "end_date": "2031-01-31"
-    },
-    {
       "id": "CONT_AWD_80GRC025FA038_8000_80GRC024DA003_8000",
       "award_id": "80GRC025FA038",
       "recipient": "SIERRA LOBO INC",
@@ -1829,6 +2643,17 @@
       "end_date": "2028-03-01"
     },
     {
+      "id": "CONT_AWD_80ARC026FA058_8000_80KSC022DA001_8000",
+      "award_id": "80ARC026FA058",
+      "recipient": "CHENEGA GLOBAL PROTECTION, LLC",
+      "amount": 146118,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "NASA PROTECTIVE SERVICES AMES TASK ORDER - USGS SECURITY OFFICER SUPPORT",
+      "start_date": "2026-10-01",
+      "end_date": "2027-03-31"
+    },
+    {
       "id": "CONT_AWD_80ARC026FA002_8000_80GRC025DA001_8000",
       "award_id": "80ARC026FA002",
       "recipient": "AHTNA INTEGRATED SERVICES LLC",
@@ -1838,6 +2663,39 @@
       "description": "PROVIDE CUSTODIAL SUPPORT TO SERVICE REQUESTS IN FY26.",
       "start_date": "2025-11-19",
       "end_date": "2026-09-30"
+    },
+    {
+      "id": "CONT_AWD_80ARC026F0034_8000_80ARC026D0001_8000",
+      "award_id": "80ARC026F0034",
+      "recipient": "CHUGACH INTELLIGENCE SOLUTIONS, LLC",
+      "amount": 2595843.42,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "PROVIDE INTEGRATED INSTITUTIONAL FACILITIES OPERATIONS AND MAINTENANCE SUPPORT SERVICES FOR NASA AMES RESEARCH CENTER.",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-20"
+    },
+    {
+      "id": "CONT_AWD_80ARC026F0021_8000_80ARC025A0002_8000",
+      "award_id": "80ARC026F0021",
+      "recipient": "CAPITAL BRAND GROUP LLC",
+      "amount": 559135.93,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "BUILDING M003 HVAC REPLACEMENT - THIS REQUIREMENT IS TO REMOVE AND REPLACE EXISTING HEATING, VENTILATION, AND AIR CONDITIONING (HVAC) UNITS ON THE ROOF OF BUILDING M003 AT NASA AMES RESEARCH CENTER (ARC)..",
+      "start_date": "2026-07-15",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_80ARC022CA001_8000_-NONE-_-NONE-",
+      "award_id": "80ARC022CA001",
+      "recipient": "MILLENNIUM SPACE SYSTEMS, INC.",
+      "amount": 25465193.74,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "MISSION OPERATIONS SUPPORT FOR AQUILLA II SPACECRAFT",
+      "start_date": "2022-10-01",
+      "end_date": "2027-09-30"
     },
     {
       "id": "CONT_AWD_80AFRC27FA004_8000_80AFRC26DA004_8000",
@@ -1862,6 +2720,39 @@
       "end_date": "2027-03-29"
     },
     {
+      "id": "CONT_AWD_80AFRC23CA016_8000_-NONE-_-NONE-",
+      "award_id": "80AFRC23CA016",
+      "recipient": "ASTROBOTIC TECHNOLOGY INC",
+      "amount": 7324630,
+      "agency": "National Aeronautics and Space Administration",
+      "naics": null,
+      "description": "FLIGHT DEMONSTRATION OF A REUSABLE SUBORBITAL VEHICLE FOR TERRESTRIAL TESTING OF LANDING TECHNOLOGIES",
+      "start_date": "2023-06-20",
+      "end_date": "2028-11-30"
+    },
+    {
+      "id": "CONT_AWD_77344427F0018_7700_NNG15SC04B_8000",
+      "award_id": "77344427F0018",
+      "recipient": "CDW GOVERNMENT LLC",
+      "amount": 54624.8,
+      "agency": "U.S. International Development Finance Corporation",
+      "naics": null,
+      "description": "HARDWARE FOR NYC OFFICE",
+      "start_date": "2027-01-04",
+      "end_date": "2027-07-03"
+    },
+    {
+      "id": "CONT_AWD_77344427F0016_7700_03310323D0035_0300",
+      "award_id": "77344427F0016",
+      "recipient": "RELX INC.",
+      "amount": 55440,
+      "agency": "U.S. International Development Finance Corporation",
+      "naics": null,
+      "description": "NEXIS NEWSDESK SUBSCRIPTION",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_77344426F0126_7700_77344424D0026_7700",
       "award_id": "77344426F0126",
       "recipient": "PACIFIC RISK ADVISORS LTD",
@@ -1882,6 +2773,17 @@
       "description": "OFPM BPA - MODELING, CREDIT AND FINANCIAL ADVISORY AND TECHNICAL SUPPORT SERVICES.",
       "start_date": "2026-07-06",
       "end_date": "2027-07-29"
+    },
+    {
+      "id": "CONT_AWD_77344423C0045_7700_-NONE-_-NONE-",
+      "award_id": "77344423C0045",
+      "recipient": "LEOWIL SETH VILLANUEVA",
+      "amount": 602618.26,
+      "agency": "U.S. International Development Finance Corporation",
+      "naics": null,
+      "description": "ODC - BUSINESS DEVELOPMENT SPECIALIST PSC",
+      "start_date": "2023-09-14",
+      "end_date": "2027-11-19"
     },
     {
       "id": "CONT_AWD_75R60227F34062_7526_75R60225D00005_7526",
@@ -2676,6 +3578,28 @@
       "end_date": "2027-12-31"
     },
     {
+      "id": "CONT_AWD_75N94021F00044_7529_GS35F091CA_4732",
+      "award_id": "75N94021F00044",
+      "recipient": "NEEVSYS INC.",
+      "amount": 1682764.1,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NIDDK IT PROGRAM MANAGEMENT AND SECURITY SERVICES REQUIREMENT.",
+      "start_date": "2021-03-19",
+      "end_date": "2024-03-18"
+    },
+    {
+      "id": "CONT_AWD_75N94021F00001_7529_HHSN316201200145W_7529",
+      "award_id": "75N94021F00001",
+      "recipient": "DLH, LLC",
+      "amount": 8273344.89,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NIDDK IT SUPPORT SERVICES",
+      "start_date": "2021-08-02",
+      "end_date": "2024-07-31"
+    },
+    {
       "id": "CONT_AWD_75N93027F00001_7529_75N95021D00012_7529",
       "award_id": "75N93027F00001",
       "recipient": "KELLY SERVICES, INC.",
@@ -3050,6 +3974,17 @@
       "end_date": "2022-11-17"
     },
     {
+      "id": "CONT_AWD_75H71121F80142_7527_GS03F135DA_4732",
+      "award_id": "75H71121F80142",
+      "recipient": "KONICA MINOLTA BUSINESS SOLUTIONS U.S.A, INC.",
+      "amount": 10481.88,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KONICA MINOLTA PREVENTATIVE MAINTENANCE AGREEMENT FOR THE OKLAHOMA CITY AREA INDIAN HEALTH SERVICE",
+      "start_date": "2021-03-12",
+      "end_date": "2022-02-28"
+    },
+    {
       "id": "CONT_AWD_75H71121F80099_7527_GS35F389DA_4732",
       "award_id": "75H71121F80099",
       "recipient": "DATA INNOVATIONS LLC",
@@ -3059,6 +3994,39 @@
       "description": "INSTRUMENT MANAGER BASED SOFTWARE SERVICES FOR THE HASKELL INDIAN HEALTH CENTER LABORATORY DEPARTMENT",
       "start_date": "2021-01-19",
       "end_date": "2022-01-31"
+    },
+    {
+      "id": "CONT_AWD_75H71027P00013_7527_-NONE-_-NONE-",
+      "award_id": "75H71027P00013",
+      "recipient": "WARE RIVER SOLUTIONS LLC",
+      "amount": 55332.5,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON PERSONAL SERVICES - LABORATORY PATHOLOGIST FOR CHINLE SERVICE UNIT HIGH COMPLEXITY LABORATORY",
+      "start_date": "2027-01-01",
+      "end_date": "2031-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71027P00004_7527_-NONE-_-NONE-",
+      "award_id": "75H71027P00004",
+      "recipient": "THE PITNEY BOWES BANK, INC.",
+      "amount": 30000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "POSTAGE FUND REPLENISHMENT SUPPORTS THE OFFICIAL MAILING REQUIREMENTS OF CROWNPOINT SERVICE UNIT (CPSU) DIVISIONS AND DEPARTMENTS BY ENSURING SUFFICIENT POSTAGE FUNDS ARE AVAILABLE FOR THE PROCESSING AND DISTRIBUTION OF OFFICIAL MAIL.",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71027F26004_7527_75H71025A00008_7527",
+      "award_id": "75H71027F26004",
+      "recipient": "SHAMROCK FOODS COMPANY",
+      "amount": 235000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "BLANKET PURCHASE AGREEMENT CALL FOR SUBSISTENCE AND NON-SUBSISTENCE FOOD SUPPLIES FOR GALLUP INDIAN MEDICAL CENTER",
+      "start_date": "2026-12-30",
+      "end_date": "2027-06-29"
     },
     {
       "id": "CONT_AWD_75H71026P00619_7527_-NONE-_-NONE-",
@@ -3124,6 +4092,50 @@
       "naics": null,
       "description": "KHC MONTHLY ELEVATOR SERVICES",
       "start_date": "2026-06-01",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71026P00211_7527_-NONE-_-NONE-",
+      "award_id": "75H71026P00211",
+      "recipient": "CDW GOVERNMENT LLC",
+      "amount": 267923.74,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "THE CONTRACTOR SHALL PROVIDE NORTHERN NAVAJO MEDICAL CENTER WITH A NEW AND UPDATED PICTURE ARCHIVING AND COMMUNICATION SYSTEMS (PACS).",
+      "start_date": "2026-04-01",
+      "end_date": "2027-01-31"
+    },
+    {
+      "id": "CONT_AWD_75H71026P00153_7527_-NONE-_-NONE-",
+      "award_id": "75H71026P00153",
+      "recipient": "NATIVEARC II, LLC",
+      "amount": 503253,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "PCN: 7638-22: INTERNAL MEDICINE PHYSICIAN SERVICES",
+      "start_date": "2026-01-20",
+      "end_date": "2027-07-25"
+    },
+    {
+      "id": "CONT_AWD_75H71026P00128_7527_-NONE-_-NONE-",
+      "award_id": "75H71026P00128",
+      "recipient": "KEATING DENTAL ARTS, INC.",
+      "amount": 75000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC DENTAL LABORATORY SERVICES",
+      "start_date": "2026-01-12",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71026P00112_7527_-NONE-_-NONE-",
+      "award_id": "75H71026P00112",
+      "recipient": "THE PITNEY BOWES BANK, INC.",
+      "amount": 109494,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC SUPPORT SERVICES - POSTAGE FEE RESERVE",
+      "start_date": "2025-12-31",
       "end_date": "2027-12-31"
     },
     {
@@ -3248,50 +4260,6 @@
       "end_date": "2027-12-31"
     },
     {
-      "id": "CONT_AWD_75H71025P00990_7527_-NONE-_-NONE-",
-      "award_id": "75H71025P00990",
-      "recipient": "TECHSENSUS, LLC",
-      "amount": 462000,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR REGISTERED NURSING SERVICES IN THE WOMEN'S HEALTH UNIT AT THE GALLUP INDIAN MEDICAL CENTER",
-      "start_date": "2025-09-13",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_75H71025P00989_7527_-NONE-_-NONE-",
-      "award_id": "75H71025P00989",
-      "recipient": "TECHSENSUS, LLC",
-      "amount": 462000,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR REGISTERED NURSING SERVICES IN THE WOMEN'S HEALTH UNIT AT THE GALLUP INDIAN MEDICAL CENTER",
-      "start_date": "2025-09-12",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_75H71025P00987_7527_-NONE-_-NONE-",
-      "award_id": "75H71025P00987",
-      "recipient": "TECHSENSUS, LLC",
-      "amount": 462000,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR REGISTERED NURSING SERVICES IN THE WOMEN'S HEALTH UNIT AT THE GALLUP INDIAN MEDICAL CENTER",
-      "start_date": "2025-09-12",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_75H71025P00966_7527_-NONE-_-NONE-",
-      "award_id": "75H71025P00966",
-      "recipient": "TECHSENSUS, LLC",
-      "amount": 462000,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR REGISTERED NURSE IN THE WOMEN'S HEALTH UNIT AT THE GALLUP INDIAN MEDICAL CENTER",
-      "start_date": "2025-09-11",
-      "end_date": "2027-06-30"
-    },
-    {
       "id": "CONT_AWD_75H71025P00963_7527_-NONE-_-NONE-",
       "award_id": "75H71025P00963",
       "recipient": "TECHSENSUS, LLC",
@@ -3312,6 +4280,17 @@
       "description": "NON-PERSONAL HEALTHCARE SERVICES FOR REGISTERED NURSING SERVICES IN THE EMERGENCY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER",
       "start_date": "2025-09-03",
       "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71025P00908_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00908",
+      "recipient": "ARCABEL SOLUTIONS LLC",
+      "amount": 26100,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "PREVENTIVE MAINTENANCE SERVICES FOR OPTOMETRY EQUIPMENT FOR IHHC",
+      "start_date": "2025-07-22",
+      "end_date": "2028-07-31"
     },
     {
       "id": "CONT_AWD_75H71025P00903_7527_-NONE-_-NONE-",
@@ -3369,6 +4348,17 @@
       "end_date": "2027-03-31"
     },
     {
+      "id": "CONT_AWD_75H71025P00712_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00712",
+      "recipient": "GALLUP WELDERS SUPPLY, INC",
+      "amount": 184440,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC - MEDICAL GAS DELIVERY",
+      "start_date": "2025-05-06",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_75H71025P00635_7527_-NONE-_-NONE-",
       "award_id": "75H71025P00635",
       "recipient": "CHENEGA GOVERNMENT MISSION SOLUTIONS, LLC",
@@ -3413,28 +4403,6 @@
       "end_date": "2027-06-30"
     },
     {
-      "id": "CONT_AWD_75H71025P00569_7527_-NONE-_-NONE-",
-      "award_id": "75H71025P00569",
-      "recipient": "BAY AREA ANESTHESIA LLC",
-      "amount": 9329600,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "CONTRACTOR SHALL PROVIDE EMERGENCY PHYSICIAN SERVICES TO THE KAYENTA HEALTHCARE CENTER IN KAYENTA, AZ.",
-      "start_date": "2025-04-07",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_75H71025P00530_7527_-NONE-_-NONE-",
-      "award_id": "75H71025P00530",
-      "recipient": "SELERITY CAPITAL, LLC",
-      "amount": 518224,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NNMC_NON_PSC_ED_RN_PCN_3048-54",
-      "start_date": "2025-03-20",
-      "end_date": "2027-05-13"
-    },
-    {
       "id": "CONT_AWD_75H71025P00507_7527_-NONE-_-NONE-",
       "award_id": "75H71025P00507",
       "recipient": "THE PITNEY BOWES BANK, INC.",
@@ -3455,6 +4423,17 @@
       "description": "SUPPLIES: COST-PER-TEST SUPPLIES FOR ISED ANALYZER AND NEW INSTRUMENT PLACEMENT",
       "start_date": "2025-03-06",
       "end_date": "2027-02-28"
+    },
+    {
+      "id": "CONT_AWD_75H71025P00407_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00407",
+      "recipient": "HHB BUILDERS & SUPPLY CO., INC.",
+      "amount": 30000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "BPA FOR MISCELLANEOUS BUILDING MATERIALS AND SUPPLIES - HHB BUILDERS",
+      "start_date": "2025-02-24",
+      "end_date": "2027-12-31"
     },
     {
       "id": "CONT_AWD_75H71025P00406_7527_-NONE-_-NONE-",
@@ -3498,6 +4477,50 @@
       "naics": null,
       "description": "FCRHC - BPAS FOR MISCELLANEOUS BUILDING SUPPLIES FOR QTR MAINTENANCE",
       "start_date": "2025-02-20",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71025P00353_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00353",
+      "recipient": "NATIONS GAS TECHNOLOGIES INC",
+      "amount": 97900,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC QUARTERS PROPANE SERVICE",
+      "start_date": "2025-01-31",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71025P00205_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00205",
+      "recipient": "SHAMROCK FOODS CO",
+      "amount": 186300,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC - SHAMROCK BPA FOR DIETETICS DEPT.",
+      "start_date": "2024-12-19",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71025P00204_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00204",
+      "recipient": "SYSCO USA I INC",
+      "amount": 186300,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC - SYSCO BPA FOR DIETETICS DEPT.",
+      "start_date": "2024-12-19",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H71025P00203_7527_-NONE-_-NONE-",
+      "award_id": "75H71025P00203",
+      "recipient": "ABBOTT LABORATORIES",
+      "amount": 186300,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC - ABBOTT BPA FOR DIETETICS DEPT.",
+      "start_date": "2024-12-19",
       "end_date": "2027-12-31"
     },
     {
@@ -3600,6 +4623,39 @@
       "end_date": "2027-06-30"
     },
     {
+      "id": "CONT_AWD_75H71024P01190_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P01190",
+      "recipient": "BLUE STONE PARTNERS, LLC",
+      "amount": 957840,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "ULTRASONOGRAPHY TECH FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER",
+      "start_date": "2024-07-24",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024P01147_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P01147",
+      "recipient": "SPIRE HEALTHCARE LLC",
+      "amount": 830400,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "ULTRASONOGRAPHY TECH FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER",
+      "start_date": "2024-07-01",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024P01143_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P01143",
+      "recipient": "FOUR WINDS STAFFING LLC",
+      "amount": 814800,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "ULTRASONOGRAPHY TECH FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER",
+      "start_date": "2024-07-01",
+      "end_date": "2027-06-30"
+    },
+    {
       "id": "CONT_AWD_75H71024P00819_7527_-NONE-_-NONE-",
       "award_id": "75H71024P00819",
       "recipient": "CHG COMPANIES, INC.",
@@ -3644,6 +4700,17 @@
       "end_date": "2027-03-31"
     },
     {
+      "id": "CONT_AWD_75H71024P00372_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P00372",
+      "recipient": "NAVAJO SANITATION, INC.",
+      "amount": 44400,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "REFUSE COLLECTION AND DISPOSAL SERVICES - TOHATCHI HEALTH CENTER - FACILITY MANAGEMENT",
+      "start_date": "2024-01-19",
+      "end_date": "2028-01-18"
+    },
+    {
       "id": "CONT_AWD_75H71024P00163_7527_-NONE-_-NONE-",
       "award_id": "75H71024P00163",
       "recipient": "AKICITA CYBER LLC",
@@ -3652,6 +4719,39 @@
       "naics": null,
       "description": "REGISTERED NURSE SERVICES AMBULATORY CARE",
       "start_date": "2024-03-20",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024P00064_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P00064",
+      "recipient": "DT-TRAK CONSULTING, INC.",
+      "amount": 804960,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER.",
+      "start_date": "2023-11-01",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024P00063_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P00063",
+      "recipient": "SPIRE HEALTHCARE LLC",
+      "amount": 856080,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER.",
+      "start_date": "2023-10-31",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024P00061_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P00061",
+      "recipient": "SPIRE HEALTHCARE LLC",
+      "amount": 910320,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER.",
+      "start_date": "2023-10-31",
       "end_date": "2027-06-30"
     },
     {
@@ -3666,6 +4766,28 @@
       "end_date": "2027-06-30"
     },
     {
+      "id": "CONT_AWD_75H71024P00044_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P00044",
+      "recipient": "SPIRE HEALTHCARE LLC",
+      "amount": 829560,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER.",
+      "start_date": "2023-10-27",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024P00041_7527_-NONE-_-NONE-",
+      "award_id": "75H71024P00041",
+      "recipient": "SPIRE HEALTHCARE LLC",
+      "amount": 815040,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL HEALTHCARE SERVICES FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER.",
+      "start_date": "2023-10-26",
+      "end_date": "2027-06-30"
+    },
+    {
       "id": "CONT_AWD_75H71024P00035_7527_-NONE-_-NONE-",
       "award_id": "75H71024P00035",
       "recipient": "TECHSENSUS, LLC",
@@ -3675,6 +4797,17 @@
       "description": "NON-PERSONAL HEALTHCARE SERVICES FOR THE RADIOLOGY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER.",
       "start_date": "2023-10-25",
       "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71024F80296_7527_36F79721D0146_3600",
+      "award_id": "75H71024F80296",
+      "recipient": "CHG COMPANIES, INC.",
+      "amount": 1360350,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "FY24 WIPCC PROVIDER SERVICES FOR URGENT CARE CLINIC AT GIMC (MD4607)",
+      "start_date": "2024-07-18",
+      "end_date": "2027-09-30"
     },
     {
       "id": "CONT_AWD_75H71023P01809_7527_-NONE-_-NONE-",
@@ -3697,6 +4830,39 @@
       "description": "CONTRACTOR SHALL PROVIDE HOSPITALIST PHYSICIAN SERVICES.",
       "start_date": "2023-06-30",
       "end_date": "2027-03-31"
+    },
+    {
+      "id": "CONT_AWD_75H71023P01004_7527_-NONE-_-NONE-",
+      "award_id": "75H71023P01004",
+      "recipient": "RAO RADIOLOGISTS, INC.",
+      "amount": 804500,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL SERVICE CONTRACT FOR REGISTERED NURSING SERVICES FOR THE KAYENTA HEALTH CENTER OUTPATIENT DEPARTMENT.",
+      "start_date": "2023-04-26",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71023P00755_7527_-NONE-_-NONE-",
+      "award_id": "75H71023P00755",
+      "recipient": "RAO RADIOLOGISTS, INC.",
+      "amount": 617285,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NON-PERSONAL HEALTHCARE SERVICES OF REGISTERED NURSES AT THE TOHATCHI HEALTH CENTER",
+      "start_date": "2023-03-20",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71023F80464_7527_V797D40126_3600",
+      "award_id": "75H71023F80464",
+      "recipient": "AB STAFFING SOLUTIONS LLC",
+      "amount": 1038296,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "IHHC OUTPATIENT PHYSICIAN SERVICES",
+      "start_date": "2023-09-19",
+      "end_date": "2027-06-30"
     },
     {
       "id": "CONT_AWD_75H71023F80462_7527_V797D40126_3600",
@@ -3743,6 +4909,28 @@
       "end_date": "2027-06-30"
     },
     {
+      "id": "CONT_AWD_75H71023F80199_7527_V797D40199_3600",
+      "award_id": "75H71023F80199",
+      "recipient": "ANDERS GROUP LLC",
+      "amount": 1677600,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "KHC RADIOLOGY IS REQUESTING FOR NON-PERSONAL SERVICE CONTRACT - MAMMOGRAPHY TECHNOLOGIST (PCN 2550-13). BASE YEAR.",
+      "start_date": "2023-03-20",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H71022P01303_7527_-NONE-_-NONE-",
+      "award_id": "75H71022P01303",
+      "recipient": "CIRRUS CONCEPT CONSULTING, LLC",
+      "amount": 795000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NPSC - REGISTERED NURSING SERVICES FOR THE TOHATCHI HEALTH CENTER",
+      "start_date": "2022-06-16",
+      "end_date": "2027-06-30"
+    },
+    {
       "id": "CONT_AWD_75H70927P00009_7527_-NONE-_-NONE-",
       "award_id": "75H70927P00009",
       "recipient": "TWO MEDICINE WATER CO",
@@ -3750,6 +4938,17 @@
       "agency": "Department of Health and Human Services",
       "naics": null,
       "description": "FY27 UTILITY- WATER AND SEWER SERVICES FOR BFSU HOSPITAL, MANY LODGES, GOVT QUARTERS IN BROWNING, MT DOS 1/1/27 - 12/31/7",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H70927P00008_7527_-NONE-_-NONE-",
+      "award_id": "75H70927P00008",
+      "recipient": "GLACIER ELECTRIC COOPERATIVE, INC.",
+      "amount": 300000,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "FY27 UTILITY-ELECTRIC SERVICES, BF HOSPITAL, GOVT QUARTERS, HBC. DOC 1/1/27 - 12/31/27.   EO14398",
       "start_date": "2027-01-01",
       "end_date": "2027-12-31"
     },
@@ -3776,6 +4975,17 @@
       "end_date": "2027-03-31"
     },
     {
+      "id": "CONT_AWD_75H70927F07002_7527_75H70927D00001_7527",
+      "award_id": "75H70927F07002",
+      "recipient": "DT-TRAK CONSULTING, INC.",
+      "amount": 97200,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "BFSU IDIQ REVENUE ENHANCEMENT SERVICE FY27",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_75H70927F07001_7527_75H70927D00001_7527",
       "award_id": "75H70927F07001",
       "recipient": "DT-TRAK CONSULTING, INC.",
@@ -3785,6 +4995,17 @@
       "description": "FPSU REVENUE ENHANCEMENT / CODING SERVICES",
       "start_date": "2027-01-01",
       "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H70926P00072_7527_-NONE-_-NONE-",
+      "award_id": "75H70926P00072",
+      "recipient": "SILVER WOLF ENTERPRISES CORP",
+      "amount": 0,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "BFSU PURCHASE TWO (2) KITCHEN REFRIGERATORS EO 14398",
+      "start_date": "2026-05-20",
+      "end_date": "2026-08-20"
     },
     {
       "id": "CONT_AWD_75H70926F07022_7527_75H70923D00016_7527",
@@ -3812,12 +5033,45 @@
       "id": "CONT_AWD_75H70926F07011_7527_75H70925D00010_7527",
       "award_id": "75H70926F07011",
       "recipient": "CHENEGA GOVERNMENT MISSION SOLUTIONS, LLC",
-      "amount": 244555.52,
+      "amount": 715111.96,
       "agency": "Department of Health and Human Services",
       "naics": null,
       "description": "FPSU LAB TECH $1,293,483.12",
       "start_date": "2026-02-11",
-      "end_date": "2027-02-12"
+      "end_date": "2028-02-12"
+    },
+    {
+      "id": "CONT_AWD_75H70926F07007_7527_75H70925D00010_7527",
+      "award_id": "75H70926F07007",
+      "recipient": "CHENEGA GOVERNMENT MISSION SOLUTIONS, LLC",
+      "amount": 1044961.24,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "FPSU NURSE TASK $2,752,050.72",
+      "start_date": "2026-02-04",
+      "end_date": "2028-02-04"
+    },
+    {
+      "id": "CONT_AWD_75H70926C00001_7527_-NONE-_-NONE-",
+      "award_id": "75H70926C00001",
+      "recipient": "AVEL ECARE LLC",
+      "amount": 7897001.4,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "TELEHEALTH BRIDGE AWARDED 5,203,949.40",
+      "start_date": "2025-12-31",
+      "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H70925P00061_7527_-NONE-_-NONE-",
+      "award_id": "75H70925P00061",
+      "recipient": "CEPHEID",
+      "amount": 63517.53,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "FB LAB CEPHEID SERVICE AGREEMENT BASE + 4 OY",
+      "start_date": "2025-03-06",
+      "end_date": "2028-02-29"
     },
     {
       "id": "CONT_AWD_75H70925P00045_7527_-NONE-_-NONE-",
@@ -3840,6 +5094,28 @@
       "description": "RADIOLOGY TECHNICIAN FOR THE VERNE E GIBBS HEALTH CENTER",
       "start_date": "2025-09-19",
       "end_date": "2028-03-01"
+    },
+    {
+      "id": "CONT_AWD_75H70925C00008_7527_-NONE-_-NONE-",
+      "award_id": "75H70925C00008",
+      "recipient": "PRAIRIE BAND HEALTH SERVICES INC",
+      "amount": 8129304.72,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "BFSU PBHS LOCUM PROVIDER SERVICES 12.01.25 TO 08.31.26 BASE OBLIGATED AMOUNT: $2,046,528.80 AGGREGATE OBLIGATED AMOUNT: $6,302,767.20",
+      "start_date": "2025-09-19",
+      "end_date": "2027-02-28"
+    },
+    {
+      "id": "CONT_AWD_75H70923P00079_7527_-NONE-_-NONE-",
+      "award_id": "75H70923P00079",
+      "recipient": "ICE ENTERPRISE LLC",
+      "amount": 0,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "CONSTRUCTION CONTRACT TO REMOVE EXISTING WALL PAPER ON WALLS AND REFINISH THE WALLS TO MATCH ADJACENT WALLS WITH TEXTURE AND PAINT.",
+      "start_date": "2023-03-21",
+      "end_date": "2023-05-31"
     },
     {
       "id": "CONT_AWD_75H70824P00001_7527_-NONE-_-NONE-",
@@ -3963,6 +5239,28 @@
       "end_date": "2026-07-31"
     },
     {
+      "id": "CONT_AWD_75H70627P00033_7527_-NONE-_-NONE-",
+      "award_id": "75H70627P00033",
+      "recipient": "VALOR NETWORK, INC.",
+      "amount": 243050,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "TELE-RADIOLOGY SERVICES FOR CRHC, EAGLE BUTTE, SD",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-31"
+    },
+    {
+      "id": "CONT_AWD_75H70627P00032_7527_-NONE-_-NONE-",
+      "award_id": "75H70627P00032",
+      "recipient": "PRO WINDMILL, INC.",
+      "amount": 9780,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "PEST CONTROL SERVICES FOR THE WAGNER IHS HEALTHCARE CENTER.",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_75H70627P00028_7527_-NONE-_-NONE-",
       "award_id": "75H70627P00028",
       "recipient": "MISSOURI BREAKS INDUSTRIES RESEARCH, INC",
@@ -3983,6 +5281,17 @@
       "description": "JVI BRIDGE 6 MONTH TELE-RADIOLOGY SERVICES 12/15/2026-6/14/2027, ROSEBUD, SD",
       "start_date": "2026-12-15",
       "end_date": "2027-06-14"
+    },
+    {
+      "id": "CONT_AWD_75H70627F80021_7527_47QTCA20D0034_4732",
+      "award_id": "75H70627F80021",
+      "recipient": "UPTODATE, INC",
+      "amount": 5132.5,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "FIRM FIXED-PRICE, NON-PERSONAL SERVICE, COMMERCIAL ITEM, DELIVERY ORDER TO PROVIDE SIMPLIFI SOFTWARE MAINTENANCE AGREEMENT",
+      "start_date": "2026-12-31",
+      "end_date": "2027-12-30"
     },
     {
       "id": "CONT_AWD_75H70627F03178_7527_75H70623D00014_7527",
@@ -4018,6 +5327,17 @@
       "end_date": "2027-04-30"
     },
     {
+      "id": "CONT_AWD_75H70627F03003_7527_75H70626D00018_7527",
+      "award_id": "75H70627F03003",
+      "recipient": "CEPHEID",
+      "amount": 207704.5,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "TASK ORDER FOR MOLECULAR DIAGNOSTIC REAGENT TEST KITS AND CONSUMABLES FOR THE  (IHS)SISSETON SERVICE UNIT.",
+      "start_date": "2027-01-01",
+      "end_date": "2027-12-31"
+    },
+    {
       "id": "CONT_AWD_75H70627F03001_7527_36F79721D0233_3600",
       "award_id": "75H70627F03001",
       "recipient": "ABBOTT LABORATORIES INC.",
@@ -4027,6 +5347,17 @@
       "description": "BRIDGE TASK ORDER FOR IMMUNOASSAY REAGENTS, SUPPLIES, AND ANALYZER SUPPORT SERVICES FOR THE IHS STANDING ROCK SERVICE UNIT",
       "start_date": "2027-01-01",
       "end_date": "2027-06-30"
+    },
+    {
+      "id": "CONT_AWD_75H70626P00162_7527_-NONE-_-NONE-",
+      "award_id": "75H70626P00162",
+      "recipient": "BAY AREA ANESTHESIA LLC",
+      "amount": 291028.9,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "NURSING BRIDGE FOR ER & OB NURSES REGISTERED NURSES FOR QUENTIN N BURDICK MEMORIAL HEALTH CARE FACILITY IN BELCOURT, ND",
+      "start_date": "2026-09-01",
+      "end_date": "2027-02-28"
     },
     {
       "id": "CONT_AWD_75H70626P00157_7527_-NONE-_-NONE-",
@@ -4070,7 +5401,7 @@
       "naics": null,
       "description": "NON-PERSONAL SERVICES - FIRM FIXED PRICE TYPE CONTRACT - PINE RIDGE COMPREHENSIVE HEALTH CARE FACILITY - OUTPATIENT DEPARTMENTS  REGISTERED NURSE/LPNS - BASE PLUS OPTION PERIODS.",
       "start_date": "2026-07-02",
-      "end_date": "2027-01-03"
+      "end_date": "2027-04-04"
     },
     {
       "id": "CONT_AWD_75H70626C00002_7527_-NONE-_-NONE-",
@@ -4081,6 +5412,17 @@
       "naics": null,
       "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE A COMPREHENSIVE SERVICE AND SUPPORT AGREEMENT FOR PICTURE ARCHIVING AND COMMUNICATIONS SYSTEM EQUIPMENT, SERVICING OF APPLICATIONS AND TO BE LOCATED AT MULTIPLE FACILITIES WITHIN THE GREAT PLAINS AREA.",
       "start_date": "2026-03-16",
+      "end_date": "2027-12-31"
+    },
+    {
+      "id": "CONT_AWD_75H70624P00169_7527_-NONE-_-NONE-",
+      "award_id": "75H70624P00169",
+      "recipient": "MARCO TECHNOLOGIES LLC",
+      "amount": 210624,
+      "agency": "Department of Health and Human Services",
+      "naics": null,
+      "description": "PRINTER/COPIER MAINTENANCE, REPAIR, SUPPORT SERVICES AND CONSUMABLE SUPPLIES, IT DEPARTMENT, CRHC BASE + 4OY        SCHEDULE A-2, GROUPED POOL BILLING SCHEDULE & EQUIPMENT MAINTENANCE AGREEMENT. PRICE IS ALL INCLUSIVE. CONTRACTOR'",
+      "start_date": "2023-12-11",
       "end_date": "2027-12-31"
     },
     {
@@ -4159,1348 +5501,6 @@
       "description": "SNAHC-HEALTH 2026 BASE PLUS 4 OPTION YEARS",
       "start_date": "2025-12-30",
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "CONT_AWD_75H70326C00001_7527_-NONE-_-NONE-",
-      "award_id": "75H70326C00001",
-      "recipient": "NATIVE AMERICAN HEALTH CENTER, INC.",
-      "amount": 2286898,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NAHC CONTRACT",
-      "start_date": "2025-12-30",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_75H70324P00041_7527_-NONE-_-NONE-",
-      "award_id": "75H70324P00041",
-      "recipient": "NATIVE DADS NETWORK",
-      "amount": 318240,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "CULTURAL GUIDE/AIDE TO ORGANIZE AND LEAD SACRED OAKS HEALING CENTER'S YOUTH PATIENTS IN CULTURAL AND RECREATIONAL ACTIVITIES.",
-      "start_date": "2024-08-09",
-      "end_date": "2027-08-08"
-    },
-    {
-      "id": "CONT_AWD_75H70127P00001_7527_-NONE-_-NONE-",
-      "award_id": "75H70127P00001",
-      "recipient": "ADVANCED DRILLING LLC",
-      "amount": 31330,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "S. DEGOEDE WELL (COW)",
-      "start_date": "2026-10-16",
-      "end_date": "2027-02-11"
-    },
-    {
-      "id": "CONT_AWD_75H70126F80001_7527_GS03F0182V_4730",
-      "award_id": "75H70126F80001",
-      "recipient": "JTF BUSINESS SYSTEMS CORPORATION",
-      "amount": 31396.55,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "POR OEHE FIELD OFFICES COPIER LEASE & MAINTENANCE - 5 SITES",
-      "start_date": "2025-10-23",
-      "end_date": "2027-11-05"
-    },
-    {
-      "id": "CONT_AWD_75H70126F30004_7527_75H70124D00003_7527",
-      "award_id": "75H70126F30004",
-      "recipient": "BLUE STAR INTEGRATIVE STUDIO LLC",
-      "amount": 810450.91,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "AAIHS FACILITIES CONDITION ASSESSMENT 2026",
-      "start_date": "2026-07-31",
-      "end_date": "2027-08-31"
-    },
-    {
-      "id": "CONT_AWD_75FCMC26F0099_7530_GS00F045DA_4732",
-      "award_id": "75FCMC26F0099",
-      "recipient": "GUIDEHOUSE INC.",
-      "amount": 20939680.98,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "TO OBTAIN A REVIEW CONTRACTOR (RC) TO PRODUCE AN IMPROPER PAYMENT RATE FOR BENEFIT YEARS 2026-2028 FOR THE FEDERAL EXCHANGE IMPROPER PAYMENT MEASUREMENT (FEIPM) AND STATE-BASED EXCHANGES IMPROPER PAYMENT MEASUREMENT (SEIPM) PROGRAM. THIS WORK CONTINU",
-      "start_date": "2026-06-01",
-      "end_date": "2028-12-31"
-    },
-    {
-      "id": "CONT_AWD_75FCMC26F0006_7530_75FCMC20D0004_7530",
-      "award_id": "75FCMC26F0006",
-      "recipient": "WESTAT, INC.",
-      "amount": 7187325,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN THE SERVICES OF A QUALIFIED CONTRACTOR TO IMPLEMENT AND MONITOR THE TESTING OF A 6-YEAR MODEL FOCUSED ON REDUCING FRAUD, WASTE (INCLUDING LOW-VALUE CARE), AND ABUSE IN MEDICARE FEE-FOR-SERVICE (FFS) VIA THE",
-      "start_date": "2025-10-16",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_75FCMC24F0225_7530_75FCMC20D0011_7530",
-      "award_id": "75FCMC24F0225",
-      "recipient": "KONIAG SERVICES, INC.",
-      "amount": 4246095.4,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THE PROVIDER ENROLLMENT STATE OVERSIGHT SERVICES TASK ORDER WILL ALLOW CMS TO OBTAIN CONTRACTOR SUPPORT TO CONDUCT STATE-SPECIFIC MEDICAID PROVIDER SCREENING AND ENROLLMENT ASSESSMENTS. EACH ASSESSMENT WILL EXAMINE CURRENT PROVIDER SCREENING AND ENRO",
-      "start_date": "2024-09-17",
-      "end_date": "2027-09-17"
-    },
-    {
-      "id": "CONT_AWD_75FCMC24F0049_7530_47QTCA19D00HF_4732",
-      "award_id": "75FCMC24F0049",
-      "recipient": "IRON VINE SECURITY LLC",
-      "amount": 102314636.85,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "CMS CYBERSECURITY INTEGRATION CENTER OPERATIONS (CCICOPS)",
-      "start_date": "2024-03-15",
-      "end_date": "2027-03-14"
-    },
-    {
-      "id": "CONT_AWD_75FCMC23F0009_7530_47QTCA18D008M_4732",
-      "award_id": "75FCMC23F0009",
-      "recipient": "NAVA PBC",
-      "amount": 43985457,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "MEDICARE A & B CLAIMS DATA TO PART D PLAN SPONSORS API (AB2D), BENEFICIARY CLAIMS DATA API (BCDA), AND DATA THE POINT OF CARE API (DPC)",
-      "start_date": "2023-01-12",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_75FCMC20C0026_7530_-NONE-_-NONE-",
-      "award_id": "75FCMC20C0026",
-      "recipient": "WELLPOINT FEDERAL SOLUTIONS, INC.",
-      "amount": 631847945.07,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "J6 A/B MAC SERVICES",
-      "start_date": "2020-08-01",
-      "end_date": "2027-07-31"
-    },
-    {
-      "id": "CONT_AWD_75FCMC19F0113_7530_GS00Q14OADU116_4732",
-      "award_id": "75FCMC19F0113",
-      "recipient": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
-      "amount": 137640137,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PROGRAM INTEGRITY MODELING AND ANALYTIC SUPPORT CONTRACT",
-      "start_date": "2019-09-25",
-      "end_date": "2027-12-28"
-    },
-    {
-      "id": "CONT_AWD_75F40127P00024_7524_-NONE-_-NONE-",
-      "award_id": "75F40127P00024",
-      "recipient": "WATERS TECHNOLOGIES CORPORATION",
-      "amount": 63733.39,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "\"EO 14398\" I-CLASS/SYNAPT XS PREVENTIVE MAINTENANCE SERVICES BASE + 4 12 MONTH OPTIONS",
-      "start_date": "2026-11-20",
-      "end_date": "2027-11-19"
-    },
-    {
-      "id": "CONT_AWD_75F40127P00023_7524_-NONE-_-NONE-",
-      "award_id": "75F40127P00023",
-      "recipient": "RANDOX LABORATORIES-US LTD",
-      "amount": 14750,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "CHEMISTRY ANALYZER SERVICE MAINTENANCE AGREEMENT EO 14398",
-      "start_date": "2026-12-29",
-      "end_date": "2027-12-28"
-    },
-    {
-      "id": "CONT_AWD_75F40127P00022_7524_-NONE-_-NONE-",
-      "award_id": "75F40127P00022",
-      "recipient": "ACCREDITATION COUNCIL FOR PHARMACY EDUCATION",
-      "amount": 31200,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "JOINT ACCREDITATION COUNCIL FOR CONTINUING MEDICAL EDUCATION",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_75F40127P00013_7524_-NONE-_-NONE-",
-      "award_id": "75F40127P00013",
-      "recipient": "AB SCIEX LLC",
-      "amount": 34389.85,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "EO 14398. PM/CORRECTIVE REPAIR SVC CONTRACT WITH SOFTWARE SUPPORT FOR AN AB SCIEX QTRAP 4500 MASS SPECTROMETER AND INTEGRATED AGILENT 1290 INFINITY III LIQUID CHROMATOGRAPHY COMPONENTS (TWO HIGH SPSPEED BINARY PUMPS AND TWO G7117A/B DIODE ARRAY DETEC",
-      "start_date": "2026-12-29",
-      "end_date": "2027-05-23"
-    },
-    {
-      "id": "CONT_AWD_75F40127F19004_7524_75F40126D00020_7524",
-      "award_id": "75F40127F19004",
-      "recipient": "NEXAIR LLC",
-      "amount": 65456.62,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "BULK LIQUID GAS STORAGE SYSTEM, TELEMETRY MONITORING AND ULTRA HIGH PURITY (UHP) NITROGEN GAS EO 14398",
-      "start_date": "2027-01-01",
-      "end_date": "2027-09-18"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19021_7524_75F40123D00021_7524",
-      "award_id": "75F40126F19021",
-      "recipient": "KAIVA STRATEGIES, LLC",
-      "amount": 242265.6,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PROJECT MANAGER II",
-      "start_date": "2026-04-27",
-      "end_date": "2027-04-26"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19006_7524_75F40123D00003_7524",
-      "award_id": "75F40126F19006",
-      "recipient": "PRIORITY ONE SERVICES, INC.",
-      "amount": 2590920.73,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "VETERINARY CLINICAL AND TECHNICAL SERVICES FOR THE WHITE OAK ANIMAL PROGRAM (WOAP)",
-      "start_date": "2025-12-29",
-      "end_date": "2027-12-29"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19005_7524_75F40123D00003_7524",
-      "award_id": "75F40126F19005",
-      "recipient": "PRIORITY ONE SERVICES, INC.",
-      "amount": 1151864.31,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "ADMINISTRATIVE SUPPORT SERVICES ANIMAL CARE AND VIVARIUM MANAGEMENT FOR THE WHITE OAK ANIMAL PROGRAM (WOAP)",
-      "start_date": "2025-12-29",
-      "end_date": "2027-12-29"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19003_7524_75F40125D00015_7524",
-      "award_id": "75F40126F19003",
-      "recipient": "WATCH HOUSE INTERNATIONAL LLC",
-      "amount": 21345.48,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THE PRINCIPAL OBJECTIVE OF THE INTERVIEWING SKILLS AND PERSONAL SAFETY REPORTS TRAINING COURSE IS TO PROVIDE FDA STAFF WITH APPROPRIATE TRAINING IN INTERVIEWING SKILLS AND PERSONAL SAFETY NECESSARY TO ENFORCING THE AGENCY LAWS AND REGULATIONS AND TO",
-      "start_date": "2026-07-15",
-      "end_date": "2026-11-14"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19002_7524_75F40125D00015_7524",
-      "award_id": "75F40126F19002",
-      "recipient": "WATCH HOUSE INTERNATIONAL LLC",
-      "amount": 20833.53,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "INTERVIEWING SKILLS AND PERSONAL SAFETY REPORTS TRAINING (APRIL, 2026)",
-      "start_date": "2026-04-20",
-      "end_date": "2026-05-24"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19001_7524_75F40125D00015_7524",
-      "award_id": "75F40126F19001",
-      "recipient": "WATCH HOUSE INTERNATIONAL LLC",
-      "amount": 22013.92,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "JANUARY SESSION: TO PROVIDE FDA FIELD AND HEADQUARTERS PERSONNEL WITH CONSISTENTLY PRESENTED OII INTERVIEWING SKILLS AND PERSONAL SAFETY REPORTS COURSE TRAINING FOR ENFORCING THE AGENCY LAWS AND REGULATIONS AND TO MAINTAIN THE APPROPRIATE LEVEL OF AW",
-      "start_date": "2026-01-22",
-      "end_date": "2026-07-25"
-    },
-    {
-      "id": "CONT_AWD_75F40125P00237_7524_-NONE-_-NONE-",
-      "award_id": "75F40125P00237",
-      "recipient": "ECOLOGY MIR GROUP LLC",
-      "amount": 614.73,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PROVISIONING AND LAUNDRY SERVICES FOR LABORATORY COATS AND TOWELS",
-      "start_date": "2025-09-25",
-      "end_date": "2026-09-24"
-    },
-    {
-      "id": "CONT_AWD_75F40125P00033_7524_-NONE-_-NONE-",
-      "award_id": "75F40125P00033",
-      "recipient": "FRANKLIN YOUNG INTERNATIONAL, INCORPORATED",
-      "amount": 14360.2,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PROCURE ANNUAL MAINTENANCE AGREEMENT FOR QIA CUBE SYSTEM",
-      "start_date": "2025-02-01",
-      "end_date": "2028-01-31"
-    },
-    {
-      "id": "CONT_AWD_75F40125P00018_7524_-NONE-_-NONE-",
-      "award_id": "75F40125P00018",
-      "recipient": "AMERICAN ASSOCIATION FOR LABORATORY ACCREDITATION, INC.",
-      "amount": 144790,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "ORA ORS LABORATORY THIRD PARTY LABORATORY ACCREDITATION SERVICES FOR ISO 17025",
-      "start_date": "2024-12-18",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_75F40125F80148_7524_GS00F079CA_4732",
-      "award_id": "75F40125F80148",
-      "recipient": "EASTERN RESEARCH GROUP INC",
-      "amount": 200687.5,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "OTS IO KNOWLEDGE MANAGEMENT - DATABASE DATA ENTRY AND CURATION",
-      "start_date": "2025-08-11",
-      "end_date": "2026-09-04"
-    },
-    {
-      "id": "CONT_AWD_75F40125F80030_7524_47QTCA18D00C7_4732",
-      "award_id": "75F40125F80030",
-      "recipient": "AFFINITECH INC",
-      "amount": 36051.89,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "MILESTONE CORPORATE VIDEO MANAGEMENT SYSTEM LICENSES",
-      "start_date": "2025-01-21",
-      "end_date": "2028-01-22"
-    },
-    {
-      "id": "CONT_AWD_75F40125F19063_7524_75F40124D00020_7524",
-      "award_id": "75F40125F19063",
-      "recipient": "VETS SYNERGETIC GROUP LLC",
-      "amount": 485637.17,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "REGULATORY SCIENTIFIC SUPPORT - TO PROVIDE SCIENTIFIC-RELATED PROFESSIONAL SERVICES WILL BE AVAILABLE ACROSS ALL FDA CENTERS.",
-      "start_date": "2025-09-22",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_75F40125F19003_7524_75F40125D00005_7524",
-      "award_id": "75F40125F19003",
-      "recipient": "C2 ALASKA, LLC",
-      "amount": 5113688.62,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "TRANSPORTATION AND TRANSIT SERVICES CAMPUS ONSITE SHUTTLE CIRCULATOR",
-      "start_date": "2025-01-06",
-      "end_date": "2028-01-17"
-    },
-    {
-      "id": "CONT_AWD_75F40125F19002_7524_75F40125D00005_7524",
-      "award_id": "75F40125F19002",
-      "recipient": "C2 ALASKA, LLC",
-      "amount": 6305019.64,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "TO PROVIDE SCHEDULE SHUTTLE SERVICES FOR FDA?S WHITE OAK CAMPUS.",
-      "start_date": "2024-12-20",
-      "end_date": "2028-01-17"
-    },
-    {
-      "id": "CONT_AWD_75F40124F80201_7524_GS07F079DA_4732",
-      "award_id": "75F40124F80201",
-      "recipient": "LABREPCO LLC",
-      "amount": 256900.54,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "ULTRA 50 EL PILOT-SIZE, SHELF FREEZE DRYER 50-LITER CONDENSER REFRIGERATION PACKAGE",
-      "start_date": "2024-07-25",
-      "end_date": "2028-02-05"
-    },
-    {
-      "id": "CONT_AWD_75F40124F19093_7524_75F40122A00009_7524",
-      "award_id": "75F40124F19093",
-      "recipient": "EAGLE HILL CONSULTING, LLC",
-      "amount": 529153.11,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "CENTER FOR DRUG EVALUATION AND RESEARCH (CDER) OFFICE OF THE CENTER DIRECTOR,  CONTROLLED SUBSTANCES STRATEGIC SUPPORT",
-      "start_date": "2024-03-11",
-      "end_date": "2025-03-19"
-    },
-    {
-      "id": "CONT_AWD_75F40124F19017_7524_75F40119D10041_7524",
-      "award_id": "75F40124F19017",
-      "recipient": "DNANEXUS, INC.",
-      "amount": 6697336.16,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PRECISIONFDA PROVIDES A FISMA-AUTHORIZED SECURE CLOUD-BASED DATA REPOSITORY AND ANALYSIS PLATFORM  FOR REVIEWERS, BIOINFORMATICIANS, RESEARCHERS, AND DATA SCIENTISTS. THE PLATFORM ENABLES COLLABORATION  BETWEEN FDA RESEARCHERS AND REVIEWERS, AND",
-      "start_date": "2024-09-26",
-      "end_date": "2026-05-28"
-    },
-    {
-      "id": "CONT_AWD_75F40124F19015_7524_75F40119D10041_7524",
-      "award_id": "75F40124F19015",
-      "recipient": "DNANEXUS, INC.",
-      "amount": 454007.72,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PRECISIONFDA PUBLIC INSTANCE OF GSRS O&M",
-      "start_date": "2024-06-03",
-      "end_date": "2026-05-28"
-    },
-    {
-      "id": "CONT_AWD_75F40124F19009_7524_75F40120D00032_7524",
-      "award_id": "75F40124F19009",
-      "recipient": "WE PHARMA, INC.",
-      "amount": 335257.54,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "TASK ORDER AGAINST IDIQ 75F40120D00032 FOR PHARMACEUTICAL DRUG PRODUCTS.",
-      "start_date": "2024-04-25",
-      "end_date": "2025-08-06"
-    },
-    {
-      "id": "CONT_AWD_75F40123C00191_7524_-NONE-_-NONE-",
-      "award_id": "75F40123C00191",
-      "recipient": "UNIVERSITY OF LIVERPOOL",
-      "amount": 614331.15,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THIS IS A FIRM FIXED PRICE CONTRACT FOR DEVELOPMENT OF A RABBIT MODEL TO CHARACTERISE ANTIFUNGAL DRUG RESISTANCE.",
-      "start_date": "2023-09-22",
-      "end_date": "2026-09-30"
-    },
-    {
-      "id": "CONT_AWD_75F40123C00174_7524_-NONE-_-NONE-",
-      "award_id": "75F40123C00174",
-      "recipient": "UTAH DEPARTMENT OF AGRICULTURE",
-      "amount": 343615.79,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "HUMAN FOOD INSPECTION PROGRAM - UTAH",
-      "start_date": "2023-09-10",
-      "end_date": "2026-09-29"
-    },
-    {
-      "id": "CONT_AWD_75F40123C00172_7524_-NONE-_-NONE-",
-      "award_id": "75F40123C00172",
-      "recipient": "AGRICULTURE, SOUTH CAROLINA DEPARTMENT OF",
-      "amount": 227560.94,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "HUMAN FOOD INSPECTION PROGRAM - SOUTH CAROLINA DEPARTMENT OF AGRICULTURE",
-      "start_date": "2023-09-11",
-      "end_date": "2026-09-29"
-    },
-    {
-      "id": "CONT_AWD_75F40123C00149_7524_-NONE-_-NONE-",
-      "award_id": "75F40123C00149",
-      "recipient": "FOOD & AGRICULTURE, CALIFORNIA DEPARTMENT OF",
-      "amount": 461265.31,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "HUMAN FOOD INSPECTIONS - CALIFORNIA (A)",
-      "start_date": "2023-09-20",
-      "end_date": "2026-09-29"
-    },
-    {
-      "id": "CONT_AWD_75F40121F19001_7524_HHSF223201700004B_7524",
-      "award_id": "75F40121F19001",
-      "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
-      "amount": 248911.14,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "TASK ORDER FOR SAFETY ANALYTIC VALIDATION SUPPORT",
-      "start_date": "2021-09-08",
-      "end_date": "2022-09-16"
-    },
-    {
-      "id": "CONT_AWD_75F40121C00116_7524_-NONE-_-NONE-",
-      "award_id": "75F40121C00116",
-      "recipient": "STATE OF WASHINGTON DEPARTMENT OF AGRICULTURE",
-      "amount": 473411.38,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "WA ANIMAL FOOD CONTRACT (BASE YEAR)",
-      "start_date": "2021-09-02",
-      "end_date": "2026-09-29"
-    },
-    {
-      "id": "CONT_AWD_75F40121C00105_7524_-NONE-_-NONE-",
-      "award_id": "75F40121C00105",
-      "recipient": "STATE OF WEST VIRGINIA DEPARTMENT OF AGRICULTURE",
-      "amount": 66698.61,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "WVA ANIMAL FOOD CONTRACT COR:  SOMA BHATTACHARYYA 3-WAY-INVOICE-MATCHING",
-      "start_date": "2021-08-17",
-      "end_date": "2026-08-26"
-    },
-    {
-      "id": "CONT_AWD_75F40121C00098_7524_-NONE-_-NONE-",
-      "award_id": "75F40121C00098",
-      "recipient": "MICHIGAN DEPARTMENT OF AGRICULTURE AND RURAL DEVELOPMENT",
-      "amount": 622348.9,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "MI AF INSPECTIONS",
-      "start_date": "2021-08-30",
-      "end_date": "2026-09-29"
-    },
-    {
-      "id": "CONT_AWD_75F40121C00077_7524_-NONE-_-NONE-",
-      "award_id": "75F40121C00077",
-      "recipient": "NORTH CAROLINA DEPARTMENT OF AGRICULTURE & CONSUMER SERVICES",
-      "amount": 1038391.53,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NC ANIMAL FOOD",
-      "start_date": "2021-08-11",
-      "end_date": "2026-09-29"
-    },
-    {
-      "id": "CONT_AWD_75ACF124F80070_7590_47QRAA23D0096_4732",
-      "award_id": "75ACF124F80070",
-      "recipient": "PEERS AND PARTNERS, INC.",
-      "amount": 9270910.24,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PROGRAM SUPPORT SERVICES PROVIDES PROFESSIONAL, ADMINISTRATIVE AND PROGRAM MANAGEMENT SUPPORT PERSONNEL TO SUPPORT THE OFFICE OF HUMAN SERVICES EMERGENCY PREPAREDNESS AND RESPONSE (OHSEPR), UNDER THE U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES (HHS)",
-      "start_date": "2024-09-30",
-      "end_date": "2027-09-29"
-    },
-    {
-      "id": "CONT_AWD_75ACF124F59002_7590_75ACF122A00003_7590",
-      "award_id": "75ACF124F59002",
-      "recipient": "GUARDIANS OF HONOR, LLC",
-      "amount": 4273556.76,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "REGION XI AND XII CUSTOMER SERVICE IMPROVEMENT PROJECT (CSIP)",
-      "start_date": "2024-07-31",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "CONT_AWD_75A50124F61014_7505_75A50122D00002_7505",
-      "award_id": "75A50124F61014",
-      "recipient": "GLAXOSMITHKLINE, LLC",
-      "amount": 18348682.9,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THIS TASK ORDER ESTABLISHES SERVICES FOR H5 PANDEMIC READINESS FOR ACQUISITION OF MEDICAL COUNTERMEASURES (MCMS) FOR PANDEMIC INFLUENZA AND EMERGING DISEASES PREPAREDNESS AND RESPONSE UNDER CONTRACT 75A50122D00002.",
-      "start_date": "2024-05-10",
-      "end_date": "2027-02-21"
-    },
-    {
-      "id": "CONT_AWD_75A50124F61010_7505_75A50122D00002_7505",
-      "award_id": "75A50124F61010",
-      "recipient": "GLAXOSMITHKLINE, LLC",
-      "amount": 7790727.67,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE STORAGE AND STABILITY FOR ANTIGENS AND ADJUVANTS FROM PRIOR CONTRACTS FOR THE DEPARTMENT OF HEALTH AND HUMAN SERVICES UNDER IDIQ 75A50122D000002 DURING BASE PERIOD YR. 3.   PERIOD OF PERFORMANCE:  FEBRUARY",
-      "start_date": "2024-02-21",
-      "end_date": "2027-05-21"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80123_7571_NNG15SC91B_8000",
-      "award_id": "7571TE27F80123",
-      "recipient": "SWISH DATA CORPORATION",
-      "amount": 304675.61,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "FDA AEMS QLIK LICENSE CONVERSION AND CAPACITY EXPANSION WITH A 12 MONTH CLIENT MANAGED SUBSCRIPTION AND 20 DAYS OF REMOTE ADVISORY SERVICES FOR THE FAERS PUBLIC DASHBOARD.",
-      "start_date": "2026-12-30",
-      "end_date": "2027-12-29"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80122_7571_75N98025D00045_7529",
-      "award_id": "7571TE27F80122",
-      "recipient": "ELSEVIER INC.",
-      "amount": 1886756.33,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PCA-ORS-11602 ELSEVIER - SCIENCEDIRECT, EMBASE AND SCOPUS",
-      "start_date": "2027-01-01",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80121_7571_NNG15SD73B_8000",
-      "award_id": "7571TE27F80121",
-      "recipient": "DISYS SOLUTIONS, INC.",
-      "amount": 48384,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NIH CIT CISCO INTERSIGHT SAAS LICENSES RENEWAL",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80120_7571_NNG15SC23B_8000",
-      "award_id": "7571TE27F80120",
-      "recipient": "ACCESSAGILITY LLC",
-      "amount": 123641.9,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "FY27 RELATIVITYONE EXTENSION",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80116_7571_NNG15SD91B_8000",
-      "award_id": "7571TE27F80116",
-      "recipient": "PARAGON MICRO INC",
-      "amount": 233360,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NIH NIEHS OFFICE OF SCIENTIFIC COMPUTING INGENUITY PATHWAY ANALYSIS SOFTWARE",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80115_7571_NNG15SC23B_8000",
-      "award_id": "7571TE27F80115",
-      "recipient": "ACCESSAGILITY LLC",
-      "amount": 47442,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "NIAMS SCIENTIFIC AND INFORMATION TECHNOLOGY BRANCH (SITB) PURCHASED THE CLIENT MANAGEMENT TOOL JAMF PRO AND JAMF CONNECT TO MANAGE OUR APPLE COMPUTERS. JAMF PRO DELIVERS CENTRALIZED MACOS DEVICE MANAGEMENT AND JAMF CONNECT DELIVERS IDENTITY-BASED MAC",
-      "start_date": "2026-12-22",
-      "end_date": "2027-11-30"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80112_7571_NNG15SD91B_8000",
-      "award_id": "7571TE27F80112",
-      "recipient": "PARAGON MICRO INC",
-      "amount": 35870,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PCA-NIEHS-13107 NIEHS OFFICE OF SCIENTIFIC COMPUTING CLC WORKBENCH SOFTWARE",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80103_7571_NNG15SD21B_8000",
-      "award_id": "7571TE27F80103",
-      "recipient": "FEDSTORE CORPORATION",
-      "amount": 893085.84,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THE DEPARTMENT OF HEALTH AND HUMAN SERVICES (HHS) INDIAN HEALTH SERVICES (IHS) HAS A NEED FOR COMPREHENSIVE MAINTENANCE, REPAIR AND SOFTWARE SUPPORT FOR ITS GOVERNMENT OWNED IBM POWER SYSTEMS HARDWARE AND ASSOCIATED IBM AIX ENVIRONMENT.",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80102_7571_80TECH26D1225_8000",
-      "award_id": "7571TE27F80102",
-      "recipient": "FSR CONSULTING LLC",
-      "amount": 0,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "DIVISION OF POLICE REQUIRES TWO (2) BABEL STREET INSIGHTS SYSTEM LICENSES, AN AI-POWERED OPEN-SOURCE INTELLIGENCE (OSINT) AND PUBLICLY AVAILABLE INFORMATION (PAI) MONITORING PLATFORM, TO SUPPORT PHYSICAL SECURITY AND EMERGENCY RESPONSE ACROSS NIH CAM",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571TE27F80095_7571_80TECH26D0632_8000",
-      "award_id": "7571TE27F80095",
-      "recipient": "VINSYS INFORMATION TECHNOLOGY, INC.",
-      "amount": 56214.62,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "IBM STORAGE SCALE LICENSE MAINTENANCE RENEWAL",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571PS27F68119_7571_75N95021D00012_7529",
-      "award_id": "7571PS27F68119",
-      "recipient": "KELLY SERVICES, INC.",
-      "amount": 111280,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "SCIENTIFIC TECHNICAL WRITER 3, RECOMPETE OF SOAR 212637",
-      "start_date": "2026-12-22",
-      "end_date": "2027-06-19"
-    },
-    {
-      "id": "CONT_AWD_7571PS27F68116_7571_75N95021D00011_7529",
-      "award_id": "7571PS27F68116",
-      "recipient": "GAP SOLUTIONS, INC.",
-      "amount": 105607.32,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "PROJECT MANAGER 2 IN SUPPORT OF NIAID VRC",
-      "start_date": "2026-12-22",
-      "end_date": "2027-06-19"
-    },
-    {
-      "id": "CONT_AWD_7571PS27F68074_7571_75N95021D00010_7529",
-      "award_id": "7571PS27F68074",
-      "recipient": "AXLE INFORMATICS, LLC",
-      "amount": 0,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "THE NIH ORS REQUIRES CONTRACTOR SUPPORT TO ASSIST THE DIVISION OF INTERNATIONAL SERVICES WITH MANAGING ADMINISTRATIVE, IMMIGRATION, AND TECHNICAL OPERATIONS RELATED TO FOREIGN NATIONAL STAFF AND VISITING SCIENTISTS. THE CONTRACTOR WILL REVIEW AND ENT",
-      "start_date": "2027-01-04",
-      "end_date": "2028-01-03"
-    },
-    {
-      "id": "CONT_AWD_7571PS27F68003_7571_75Q80125D00004_7528",
-      "award_id": "7571PS27F68003",
-      "recipient": "KAISER FOUNDATION HOSPITALS",
-      "amount": 385000,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "EPC VII SYSTEMATIC REVIEW UPDATE - USPSTF - HEALTHY LIFESTYLE FOR CVD PREVENTION",
-      "start_date": "2026-12-28",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_7571MN27F67001_7571_7571MN26A00009_7571",
-      "award_id": "7571MN27F67001",
-      "recipient": "REVEILLE GROUP LLC",
-      "amount": 209281,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "BPA CALL ORDER AWARD FOR THE INTEGRATED COMMUNICATIONS AND ADVISORY SUPPORT FOR GREAT AMERICAN RECOVERY (GAR) INITIATIVE.",
-      "start_date": "2026-12-31",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "CONT_AWD_7571MN26F80095_7571_47QTCA26D0054_4732",
-      "award_id": "7571MN26F80095",
-      "recipient": "PROJECT MANAGER USA, INC.",
-      "amount": 249246.61,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "10TH FLOOR AV SYSTEM INSTALLATION",
-      "start_date": "2026-09-09",
-      "end_date": "2027-04-08"
-    },
-    {
-      "id": "CONT_AWD_7571MN26F80081_7571_HHSN316201200008W_7529",
-      "award_id": "7571MN26F80081",
-      "recipient": "BOOZ ALLEN HAMILTON INC",
-      "amount": 2062154.06,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "INFORMATION TECHNOLOGY SOLUTIONS AT ASPE: DEVELOPMENT, OPERATIONS, AND MAINTENANCE SUPPORT",
-      "start_date": "2026-09-26",
-      "end_date": "2027-09-25"
-    },
-    {
-      "id": "CONT_AWD_7571MN26F80019_7571_47QRAA18D00FZ_4732",
-      "award_id": "7571MN26F80019",
-      "recipient": "THE BIZZELL GROUP LLC",
-      "amount": 7931910.85,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "OHS CENTRAL OFFICE CUSTOMER SERVICE SUPPORT",
-      "start_date": "2026-03-31",
-      "end_date": "2027-03-29"
-    },
-    {
-      "id": "CONT_AWD_7571MN26C00004_7571_-NONE-_-NONE-",
-      "award_id": "7571MN26C00004",
-      "recipient": "GOVERNMENT SOLUTIONS GROUP, LLC",
-      "amount": 8765368.64,
-      "agency": "Department of Health and Human Services",
-      "naics": null,
-      "description": "HIPPA INVESTIGATIVE AND ADMINISTRATIVE SUPPORT",
-      "start_date": "2026-03-12",
-      "end_date": "2027-03-11"
-    },
-    {
-      "id": "CONT_AWD_73351021F0220_7300_NNG15SD11B_8000",
-      "award_id": "73351021F0220",
-      "recipient": "GOVSMART, INC.",
-      "amount": 17869199.1,
-      "agency": "Small Business Administration",
-      "naics": null,
-      "description": "COMMUNITY NAVIGATORS PILOT - SALESFORCE SUPPORT SERVICES",
-      "start_date": "2021-09-29",
-      "end_date": "2025-09-28"
-    },
-    {
-      "id": "CONT_AWD_72MC1024C00008_7200_-NONE-_-NONE-",
-      "award_id": "72MC1024C00008",
-      "recipient": "LEIDIT, LLC",
-      "amount": 2835145,
-      "agency": "Department of State",
-      "naics": null,
-      "description": "LEIDIT SERVICENOW APEC SUPPORT",
-      "start_date": "2024-09-23",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "CONT_AWD_72001G26C00015_7200_-NONE-_-NONE-",
-      "award_id": "72001G26C00015",
-      "recipient": "HCC CONSULTING LLC",
-      "amount": 633389.8,
-      "agency": "Agency for International Development",
-      "naics": null,
-      "description": "PUBLIC KEY INFRASTRUCTURE (PKI) ENVIRONMENT",
-      "start_date": "2026-06-05",
-      "end_date": "2027-03-31"
-    },
-    {
-      "id": "CONT_AWD_70ZU0327PSBPL0010_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0327PSBPL0010",
-      "recipient": "LIGHT STRUCTURES INC.",
-      "amount": 143114,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "FRC HSMS 1165",
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "CONT_AWD_70ZU0327PSBPL0003_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0327PSBPL0003",
-      "recipient": "REEDSPORT MACHINE & FABRICATION, LLC",
-      "amount": 5781,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "HAUL OUT AND WELDING",
-      "start_date": "2026-11-19",
-      "end_date": "2026-12-23"
-    },
-    {
-      "id": "CONT_AWD_70ZU0327P60731Y00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0327P60731Y00",
-      "recipient": "JAG INDUSTRIAL SERVICES, INC",
-      "amount": 198405,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "EAGLE KEEL RIVET INSTALLATION",
-      "start_date": "2027-01-11",
-      "end_date": "2027-01-17"
-    },
-    {
-      "id": "CONT_AWD_70ZU0327P60730Y00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0327P60730Y00",
-      "recipient": "WILDCAT PROPELLERS, INC",
-      "amount": 4396.12,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "PROPELLER INSPECTION",
-      "start_date": "2027-01-05",
-      "end_date": "2027-01-31"
-    },
-    {
-      "id": "CONT_AWD_70ZU0327F62104Y00_7008_70Z04026D62103Y00_7008",
-      "award_id": "70ZU0327F62104Y00",
-      "recipient": "JET BLAST, INC.",
-      "amount": 15160.39,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "TANK AND BILGE CLEANING ON USCGC POMPANO",
-      "start_date": "2026-12-28",
-      "end_date": "2027-04-02"
-    },
-    {
-      "id": "CONT_AWD_70ZU0227FLREP0011_7008_N6817121D0017_9700",
-      "award_id": "70ZU0227FLREP0011",
-      "recipient": "INCHCAPE SHIPPING SERVICES DUBAI LLC",
-      "amount": 21982.46,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "USCGC STORIS CANADA CANAL TRANSIT",
-      "start_date": "2026-11-13",
-      "end_date": "2026-11-14"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127PMECP0036_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127PMECP0036",
-      "recipient": "R & M GOVERNMENT SERVICES INC",
-      "amount": 30048,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "CHAIN AND ANCHOR RENEW",
-      "start_date": "2026-12-30",
-      "end_date": "2027-06-15"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127P29416B00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127P29416B00",
-      "recipient": "PACIFIC POWER GROUP, LLC",
-      "amount": 18890.92,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "2127407B4500AK002 OIR PUMP, COOLING, SALT WATER 2930 12-344-4810",
-      "start_date": "2026-12-29",
-      "end_date": "2027-06-22"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127P29023B00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127P29023B00",
-      "recipient": "PROPULSION SYSTEMS, INC.",
-      "amount": 630606.75,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "2010-01-143-5217 OPEN, INSPECT, REPORT AND REPAIR OF HUB, STBD",
-      "start_date": "2026-12-28",
-      "end_date": "2027-10-04"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127P20420B00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127P20420B00",
-      "recipient": "S I T CORPORATION",
-      "amount": 33150,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "2127407B29PBRO082 STRAINER, SEDIMENT 4730 01-728-6280",
-      "start_date": "2026-12-29",
-      "end_date": "2027-05-10"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127P20033B00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127P20033B00",
-      "recipient": "JA MOODY LLC",
-      "amount": 71350,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "4820-01-695-2538 VALVE GLOBE",
-      "start_date": "2026-12-26",
-      "end_date": "2028-06-10"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127P20010B00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127P20010B00",
-      "recipient": "JOHNSON & TOWERS LLC",
-      "amount": 175570.4,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "5998-12-412-6831 LOCAL OPERATING STATION",
-      "start_date": "2026-12-28",
-      "end_date": "2027-05-01"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127P20004B00_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127P20004B00",
-      "recipient": "THE W.W. WILLIAMS COMPANY, LLC",
-      "amount": 86051.84,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "5895-12-395-9484 CONTROL MONITOR",
-      "start_date": "2026-12-28",
-      "end_date": "2027-04-01"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127F17039B00_7008_70Z08026D17005B00_7008",
-      "award_id": "70ZU0127F17039B00",
-      "recipient": "INCREDIBLE SUPPLY LLC",
-      "amount": 1270.74,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "PURCHASE QTY 1 BATTERY STORAGE NSN 6140 01-658-6209 PURCHASE QTY 1 BATTERY ASSY NSN 6140 01-512-5788",
-      "start_date": "2026-12-29",
-      "end_date": "2027-02-22"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127F16001B00_7008_70Z08026D16007B00_7008",
-      "award_id": "70ZU0127F16001B00",
-      "recipient": "DAMCO, INC",
-      "amount": 143480.48,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "OVERHAUL OF (16) PORT RUDDER ASSEMBLY, NSN: 2040-01-461- 1944",
-      "start_date": "2027-02-12",
-      "end_date": "2027-02-12"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127F16000B00_7008_70Z08026D16007B00_7008",
-      "award_id": "70ZU0127F16000B00",
-      "recipient": "DAMCO, INC",
-      "amount": 152448.01,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "OVERHAUL OF (17) STBD RUDDER ASSEMBLY, NSN: 2040-01-461- 1943",
-      "start_date": "2026-12-29",
-      "end_date": "2027-06-25"
-    },
-    {
-      "id": "CONT_AWD_70ZU0127CPBPL0010_7008_-NONE-_-NONE-",
-      "award_id": "70ZU0127CPBPL0010",
-      "recipient": "PACIFIC SHIPYARDS INTERNATIONAL, LLC",
-      "amount": 4309817.88,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "USCGC MYRTLE HAZARD DD FY27",
-      "start_date": "2027-04-27",
-      "end_date": "2027-08-24"
-    },
-    {
-      "id": "CONT_AWD_70ZL9527FPORT0006_7008_70Z08425GBOST0001_7008",
-      "award_id": "70ZL9527FPORT0006",
-      "recipient": "CLEAN HARBORS ENVIRONMENTAL SERVICES INC",
-      "amount": 40000,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "UCGPP26017 PROVIDE LABOR, MATERIALS AND EQUIPMENT TO MITIGATE THE HARMFUL AFFECT OF OIL SPILL OR HAZARDOUS CHEMICAL INCIDENT, AS DIRECTED BY THE FEDERAL ON SCENE COORDINATOR REPRESENTATIVE.",
-      "start_date": "2026-09-10",
-      "end_date": "2026-11-10"
-    },
-    {
-      "id": "CONT_AWD_70ZL9327FPCAR0002_7008_N0002325D0070_9700",
-      "award_id": "70ZL9327FPCAR0002",
-      "recipient": "PARSH MARINE (S) PTE. LTD.",
-      "amount": 26789975,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "VENDOR TO PROVIDE LODGING AND VEHICLES FOR ECS IN SINGAPORE",
-      "start_date": "2027-01-05",
-      "end_date": "2028-01-04"
-    },
-    {
-      "id": "CONT_AWD_70ZL9327FACAR0006_7008_N6817121D0017_9700",
-      "award_id": "70ZL9327FACAR0006",
-      "recipient": "INCHCAPE SHIPPING SERVICES DUBAI LLC",
-      "amount": 10297.9,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "FFP: PIER SERVICES FOR CGC CHARLES MOULTHROPE AND CGC ROBERT GOLDMAN , MUARA, BRUNEI 12/30/2026 (BSF - 1DY)",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30"
-    },
-    {
-      "id": "CONT_AWD_70ZL9327FACAR0004_7008_N0002325D0082_9700",
-      "award_id": "70ZL9327FACAR0004",
-      "recipient": "TERRESTRIS, LLC",
-      "amount": 797466.04,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "LODGING ECS IN PANAMA",
-      "start_date": "2026-12-15",
-      "end_date": "2027-02-15"
-    },
-    {
-      "id": "CONT_AWD_70ZL7127PTRCM0001_7008_-NONE-_-NONE-",
-      "award_id": "70ZL7127PTRCM0001",
-      "recipient": "L.M.A. SERVICES LLC",
-      "amount": 12495,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "TCCM FITNESS EQUIPMENT SRVC",
-      "start_date": "2027-04-01",
-      "end_date": "2028-03-31"
-    },
-    {
-      "id": "CONT_AWD_70ZL2627PMIAM0014_7008_-NONE-_-NONE-",
-      "award_id": "70ZL2627PMIAM0014",
-      "recipient": "WASTE MANAGEMENT INC OF FLORIDA",
-      "amount": 6600,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "RECURRING RECYCLING SERVICES FOR USCG SECTOR KEY WEST.",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_70ZL2627FMIAM0005_7008_GS00F178DA_4732",
-      "award_id": "70ZL2627FMIAM0005",
-      "recipient": "LEXISNEXIS SPECIAL SERVICES INC",
-      "amount": 2500,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "BACKGROUND INVESTIGATION RECURRING SERVICES FOR USCG SOUTHEAST DISTRICT COMMAND",
-      "start_date": "2027-01-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_70ZL2227PHONO0059_7008_-NONE-_-NONE-",
-      "award_id": "70ZL2227PHONO0059",
-      "recipient": "PACIFIC COMMERCIAL SERVICES, INC.",
-      "amount": 16073.29,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "OILY WATER DISPOSAL SERVICE FOR USCG BASE HONOLULU",
-      "start_date": "2026-12-29",
-      "end_date": "2027-01-22"
-    },
-    {
-      "id": "CONT_AWD_70ZL2227PHONO0058_7008_-NONE-_-NONE-",
-      "award_id": "70ZL2227PHONO0058",
-      "recipient": "PACIFIC COMMERCIAL SERVICES, INC.",
-      "amount": 13654.44,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "OILY WATER DISPOSAL SERVICE (USCG BASE HONOLULU)",
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-22"
-    },
-    {
-      "id": "CONT_AWD_70ZL2227PHONO0057_7008_-NONE-_-NONE-",
-      "award_id": "70ZL2227PHONO0057",
-      "recipient": "CAMERON CHEMICAL CORP",
-      "amount": 9722.23,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "LUBRIZOL DISPOSAL SERVICE (USCG BASE HONOLULU)",
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-15"
-    },
-    {
-      "id": "CONT_AWD_70ZL2227PHONO0056_7008_-NONE-_-NONE-",
-      "award_id": "70ZL2227PHONO0056",
-      "recipient": "CAMERON CHEMICAL CORP",
-      "amount": 4200,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "DISPOSAL OF DIESEL SPILL & AFFF SPILL CLEAN-UP MATERIALS FOR USCG BASE HONOLULU",
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-15"
-    },
-    {
-      "id": "CONT_AWD_70ZL1727CCLEV0001_7008_-NONE-_-NONE-",
-      "award_id": "70ZL1727CCLEV0001",
-      "recipient": "BLUE SPADER CONTRACTORS INC",
-      "amount": 118810.35,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "CASREP REPAIR SEWAGE LIFT STATION AND SANITARY DROP LINE REPAIR, USCG STATION GRAND HAVEN, GRAND HAVEN, MI 49417.",
-      "start_date": "2026-11-02",
-      "end_date": "2027-03-01"
-    },
-    {
-      "id": "CONT_AWD_70ZL1527PCCOD0018_7008_-NONE-_-NONE-",
-      "award_id": "70ZL1527PCCOD0018",
-      "recipient": "JOHN W NEAL II",
-      "amount": 10250,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "EMERGENCY REPLACEMENT ELECTRICAL PANEL AND SERVICE ENTRANCE AT 5721 SCOTT CIR DUE TO STORM DAMAGE",
-      "start_date": "2026-12-28",
-      "end_date": "2027-01-27"
-    },
-    {
-      "id": "CONT_AWD_70ZL1427PBOST0038_7008_-NONE-_-NONE-",
-      "award_id": "70ZL1427PBOST0038",
-      "recipient": "CULLIGAN INTERNATIONAL COMPANY",
-      "amount": 6348,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "WELL WATER INSTALLATION",
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-31"
-    },
-    {
-      "id": "CONT_AWD_70Z0G126FSNY00002_7008_70Z04721DLYDCOL02_7008",
-      "award_id": "70Z0G126FSNY00002",
-      "recipient": "LLOYD COLLINS JV",
-      "amount": 237019.48,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "AWARD OF A/E DESIGN REPAIR ATON NEW YORK, PSN 30577696 IN THE AMOUNT OF $233,105.41 FOR A/E DESIGN AND ENGINEERING SERVICES ONLY.",
-      "start_date": "2026-05-28",
-      "end_date": "2027-01-29"
-    },
-    {
-      "id": "CONT_AWD_70Z08826FESDV0012_7008_70Z04724DPCNI0006_7008",
-      "award_id": "70Z08826FESDV0012",
-      "recipient": "BRISTOL DESIGN BUILD SERVICES, LLC",
-      "amount": 9433807.5,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "MAJOR M&R YAQUINA BAY HOUSING PHASE I, USCG STATION YAQUINA BAY, LINCOLN, OR",
-      "start_date": "2026-09-21",
-      "end_date": "2027-10-20"
-    },
-    {
-      "id": "CONT_AWD_70Z08526FLREP0116_7008_70Z08526DLREP0003_7008",
-      "award_id": "70Z08526FLREP0116",
-      "recipient": "ROLLS-ROYCE SOLUTIONS AMERICA INC",
-      "amount": 5436913.89,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "STRATTON 24K MPDE OVERHAUL",
-      "start_date": "2026-10-27",
-      "end_date": "2027-03-02"
-    },
-    {
-      "id": "CONT_AWD_70Z08526FLREP0109_7008_70Z08526DLREP0009_7008",
-      "award_id": "70Z08526FLREP0109",
-      "recipient": "DETYENS SHIPYARDS INC",
-      "amount": 21212620.74,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "THE PURPOSE OF THIS TASK ORDER IS TO EFFECTUATE DRYDOCK REPAIRS FOR THE USCGC JAMES.",
-      "start_date": "2026-10-14",
-      "end_date": "2027-02-28"
-    },
-    {
-      "id": "CONT_AWD_70Z08526FLREP0087_7008_70Z08526DLREP0009_7008",
-      "award_id": "70Z08526FLREP0087",
-      "recipient": "DETYENS SHIPYARDS INC",
-      "amount": 31638107.68,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "CGC HAMILTON FY26 HEAVY DEPOT MAINTENANCE DRYDOCK",
-      "start_date": "2026-07-01",
-      "end_date": "2027-01-07"
-    },
-    {
-      "id": "CONT_AWD_70Z08423CNEWO0001_7008_-NONE-_-NONE-",
-      "award_id": "70Z08423CNEWO0001",
-      "recipient": "THE ARC OF GREATER NEW ORLEANS",
-      "amount": 279516.25,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "TO PROVIDE FUNDING FOR JANITORIAL SERVICES AT USCG SECTOR NEW ORLEANS",
-      "start_date": "2022-11-01",
-      "end_date": "2027-10-31"
-    },
-    {
-      "id": "CONT_AWD_70Z08423CDL930010_7008_-NONE-_-NONE-",
-      "award_id": "70Z08423CDL930010",
-      "recipient": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
-      "amount": 5116924.38,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "AWARD FOR JANITORIAL AND MESS SERVICES AT AIR STATION CLEARWATER.",
-      "start_date": "2023-06-01",
-      "end_date": "2027-12-31"
-    },
-    {
-      "id": "CONT_AWD_70Z08026CPBPL0043_7008_-NONE-_-NONE-",
-      "award_id": "70Z08026CPBPL0043",
-      "recipient": "J. GOODISON COMPANY",
-      "amount": 1371150.66,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "USCGC WILLIAM SPARLING DD FY27",
-      "start_date": "2026-11-10",
-      "end_date": "2027-03-10"
-    },
-    {
-      "id": "CONT_AWD_70Z04424FCMPL0004_7008_70Z04421D21000600_7008",
-      "award_id": "70Z04424FCMPL0004",
-      "recipient": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
-      "amount": 4485775,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "R21 COASTAL FIRM FIXED PRICE TASK ORDER SERVER 2019 UPGRADE AND CONSOLIDATION RE (RECURRING ENGINEERING)",
-      "start_date": "2024-08-26",
-      "end_date": "2026-05-31"
-    },
-    {
-      "id": "CONT_AWD_70Z03827PN0000029_7008_-NONE-_-NONE-",
-      "award_id": "70Z03827PN0000029",
-      "recipient": "MHD-ROCKLAND INC.",
-      "amount": 153312,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "OVERHAUL OF CONTROL BOX FOR USE ON THE HC-27J AIRCRAFT. CLASS DETERMINATION FOR NONAVAILABILITY ARTICLES IAW FAR 25.103(B)(1) APPLIES TO THIS ACTION, BAA EXCEPTION MTF IS IN THE FILE.",
-      "start_date": "2026-12-29",
-      "end_date": "2027-07-27"
-    },
-    {
-      "id": "CONT_AWD_70Z03827PN0000028_7008_-NONE-_-NONE-",
-      "award_id": "70Z03827PN0000028",
-      "recipient": "MHD-ROCKLAND INC.",
-      "amount": 40479,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "CLASS DETERMINATION FOR NONAVAILABILITY ARTICLES IAW FAR 25.103(B)(1) APPLIES TO THIS ACTION, BAA EXCEPTION MTF IS IN THE FILE. PURCHASE OF FILTER CARTRIDGE FOR THE HC-27J AIRCRAFT.",
-      "start_date": "2026-12-29",
-      "end_date": "2027-03-09"
-    },
-    {
-      "id": "CONT_AWD_70Z03827PN0000027_7008_-NONE-_-NONE-",
-      "award_id": "70Z03827PN0000027",
-      "recipient": "MHD-ROCKLAND INC.",
-      "amount": 67234,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "CLASS DETERMINATION FOR NONAVAILABILITY ARTICLES IAW FAR 25.103(B)(1) APPLIES TO THIS ACTION, BAA EXCEPTION MTF IS IN THE FILE. PURCHASE OF WINDSHIELD, RH FOR THE HC-27J AIRCRAFT.",
-      "start_date": "2026-12-28",
-      "end_date": "2027-11-28"
-    },
-    {
-      "id": "CONT_AWD_70Z03827PN0000019_7008_-NONE-_-NONE-",
-      "award_id": "70Z03827PN0000019",
-      "recipient": "DANBURY MISSION TECHNOLOGIES, LLC",
-      "amount": 109340,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "REPAIR OF BUS INTERFACE UNIT WITH OPT QTY OF 4",
-      "start_date": "2026-12-07",
-      "end_date": "2027-03-28"
-    },
-    {
-      "id": "CONT_AWD_70Z03827PA0000125_7008_-NONE-_-NONE-",
-      "award_id": "70Z03827PA0000125",
-      "recipient": "AIRBUS DS MILITARY AIRCRAFT, INC.",
-      "amount": 79224.16,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "CLASS DETERMINATION FOR NONAVAILABILITY ARTICLES IAW FAR 25.103(B)(1) APPLIES TO THIS ACTION, BAA EXCEPTION MTF IS IN THE FILE. PURCHASE OF VARIOUS SPARES FOR THE HC-144 AIRCRAFT.",
-      "start_date": "2026-12-29",
-      "end_date": "2028-05-12"
-    },
-    {
-      "id": "CONT_AWD_70Z03827PA0000104_7008_-NONE-_-NONE-",
-      "award_id": "70Z03827PA0000104",
-      "recipient": "AMETEK AIRCRAFT PARTS & ACCESSORIES INC",
-      "amount": 34722,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "OVERHAUL OF A/C GENERATOR FOR HC-144 AIRCRAFT.",
-      "start_date": "2026-12-11",
-      "end_date": "2027-02-12"
-    },
-    {
-      "id": "CONT_AWD_70Z03827FS0000003_7008_70Z03825DS0000002_7008",
-      "award_id": "70Z03827FS0000003",
-      "recipient": "GOLDBELT INTEGRATED LOGISTICS SERVICES, LLC",
-      "amount": 45195.24,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "ADDITIONAL POSIITON ADDED TO OPTION PERIOD ONE (1).",
-      "start_date": "2027-01-01",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_70Z03827FA0000049_7008_70Z03826DL0000001_7008",
-      "award_id": "70Z03827FA0000049",
-      "recipient": "AIRBUS DS MILITARY AIRCRAFT, INC.",
-      "amount": 5768.46,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "PROCUREMENT OF VARIOUS SPARES FOR USE ON THE HC-144 AIRCRAFT. CLASS DETERMINATION FOR NONAVAILABILITY ARTICLES IAW FAR 25.103(B)(1) APPLIES TO THIS ACTION, BAA EXCEPTION MTF IS IN THE FILE.",
-      "start_date": "2026-12-28",
-      "end_date": "2027-12-06"
-    },
-    {
-      "id": "CONT_AWD_70Z03826PB0000009_7008_-NONE-_-NONE-",
-      "award_id": "70Z03826PB0000009",
-      "recipient": "L3 TECHNOLOGIES, INC.",
-      "amount": 4584433,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "PROCUREMENT OF 20 EACH SMALL TACTICAL TERMINAL (STT) KOR-24A-NAVAL VARIANTS AND 21 EACH STT FAN TRAYS.",
-      "start_date": "2026-09-15",
-      "end_date": "2027-06-30"
-    },
-    {
-      "id": "CONT_AWD_70Z03826PA0000304_7008_-NONE-_-NONE-",
-      "award_id": "70Z03826PA0000304",
-      "recipient": "TELEPHONICS CORPORATION",
-      "amount": 149507,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "REPAIR OF ANTENNA-PEDESTAL FOR THE HC-144 AIRCRAFT.",
-      "start_date": "2026-05-21",
-      "end_date": "2026-08-29"
-    },
-    {
-      "id": "CONT_AWD_70Z03826FF0000610_7008_70Z03822DB2000014_7008",
-      "award_id": "70Z03826FF0000610",
-      "recipient": "AIRBUS HELICOPTERS, INC.",
-      "amount": 606371.44,
-      "agency": "Department of Homeland Security",
-      "naics": null,
-      "description": "DELIVERY ORDER OF VARIOUS SPARES TO BE USED ON USCG MH-65 AIRCRAFT. \\NCLASS DETERMINATION NONAVAILABILITY ARTICLES IAW FAR 25.103(B)(1) APPLIES TO THIS ACTION, BAA EXCEPTION MTF IS IN THE FILE.",
-      "start_date": "2026-09-10",
-      "end_date": "2028-09-26"
     }
   ]
 }
